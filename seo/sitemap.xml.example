@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  INACTIVE EXAMPLE: preservdesk.com is a proposed domain, not confirmed owned.
+  Confirm ownership, HTTPS hosting, and the final preferred hostname first.
+  Replace these URLs as needed, then publish as /sitemap.xml at the site root.
+  See seo/LAUNCH-CHECKLIST.md. No modification dates are asserted here.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://preservdesk.com/</loc>
+  </url>
+  <url>
+    <loc>https://preservdesk.com/products.html</loc>
+  </url>
+  <url>
+    <loc>https://preservdesk.com/services.html</loc>
+  </url>
+</urlset>
