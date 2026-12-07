@@ -20,10 +20,10 @@
             </button>
             <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
               <a href="./index.html"${current("home")}>Home</a>
-              <a href="./products.html"${current("products")}>Products</a>
               <a href="./services.html"${current("services")}>Services</a>
+              <a href="./products.html"${current("products")}>Our work</a>
               <a href="${homeLink("about")}">Our team</a>
-              <a class="button button-small" href="${homeLink("contact")}">Let’s talk <span class="arrow-icon" aria-hidden="true"></span></a>
+              <a class="button button-small" href="${homeLink("contact")}">Request support <span class="arrow-icon" aria-hidden="true"></span></a>
             </nav>
           </div>
         </header>`;
