@@ -1,6 +1,6 @@
 # PreservDesk
 
-A responsive, single-page website for property preservation processing, bids, and operations support. The site uses plain HTML, CSS, and JavaScript with no dependencies or build step.
+A responsive, three-page website for property preservation processing, bids, and operations support. The site uses plain HTML, CSS, and JavaScript with no dependencies, Node.js requirement, or build step.
 
 ## Develop locally
 
@@ -12,24 +12,30 @@ If you prefer to use a local HTTP server and already have Python installed, run 
 python3 -m http.server 3000
 ```
 
-For publication, upload `index.html` and the complete `css/`, `js/`, and `assets/` directories to any static hosting service. All website asset paths are relative, so the same files work at a domain root or inside a subfolder without configuration changes.
+For publication, upload all three HTML files (`index.html`, `products.html`, and `services.html`) and the complete `css/`, `js/`, and `assets/` directories to any static hosting service. All website asset paths are relative, so the same files work at a domain root or inside a subfolder without configuration changes.
 
 ## Edit the website
 
-| File or directory       | Purpose                                                                 |
-| ----------------------- | ----------------------------------------------------------------------- |
-| `index.html`            | Page copy, sections, service descriptions, contact fields, and metadata |
-| `css/styles.css`        | Colors, typography, layout, and interaction states                     |
-| `css/responsive.css`    | Tablet and phone layouts, plus reduced-motion preferences              |
-| `js/main.js`            | Mobile navigation, form interaction, privacy dialog, and footer year    |
-| `js/inquiry.js`         | Contact address and encoded email-draft formatting                      |
-| `assets/brand/`         | Full horizontal logo, separate house mark, and favicon                  |
-| `assets/images/`        | Replaceable website photographs                                         |
-| `BRAND.md`              | Palette, mark usage, and writing guidance                               |
+| File or directory           | Purpose                                                               |
+| --------------------------- | --------------------------------------------------------------------- |
+| `index.html`                | Home page, business positioning, contact form, and metadata           |
+| `products.html`             | Deliverables and work packages                                        |
+| `services.html`             | Service scope and operational support                                 |
+| `css/styles.css`            | Colors, typography, layout, and interaction states                    |
+| `css/responsive.css`        | Tablet and phone layouts, plus reduced-motion preferences             |
+| `js/navigation.js`          | Shared header, page links, mobile menu, and compact header on scroll  |
+| `js/main.js`                | Optional page interactions: inquiry form, privacy dialog, footer year |
+| `js/inquiry.js`             | Contact address and encoded email-draft formatting                    |
+| `assets/brand/`             | Full horizontal logo, separate house mark, and favicon                |
+| `assets/images/`            | Replaceable website photographs                                       |
+| `BRAND.md`                  | Palette, mark usage, and writing guidance                             |
+| `docs/competitor-review.md` | Research status, owner-confirmed scope, and source-review next steps  |
 
-The JavaScript files load as classic deferred scripts, with `js/inquiry.js` loaded before `js/main.js`. The inquiry helper exposes `window.PreservDeskInquiry`, which the page interactions use to prepare email drafts. Keep this script order when editing the page.
+The JavaScript files load as classic deferred scripts. Each page uses the shared `<preservdesk-header>` custom element, defined in `js/navigation.js`. Its `data-page` attribute (`home`, `products`, or `services`) identifies the current navigation item. The header stays at the top while scrolling and switches to a compact layout after scrolling down. Edit shared header markup and behavior in that one JavaScript file rather than duplicating it across HTML pages.
 
-The contact address is **perservdesk@gmail.com**. If it changes, update `js/inquiry.js` and the visible address and email links in `index.html`.
+Load `js/inquiry.js` before `js/main.js`. The inquiry helper exposes `window.PreservDeskInquiry`, which the page interactions use to prepare email drafts. `main.js` checks whether the inquiry form and privacy-dialog controls exist, so pages without those elements can share the script. Keep the script order when editing pages. No module loader, framework, HTML-fetch step, or Node.js server is required.
+
+The contact address is **perservdesk@gmail.com**. If it changes, update `js/inquiry.js` and the visible address and email links in all three HTML files.
 
 ## Replace the photographs
 
@@ -40,7 +46,7 @@ Replace these files with your own photos while keeping the names:
 
 These images do not depict PreservDesk's office, team, clients, or completed work. Source and image notes are recorded in `assets/images/CREDITS.md`.
 
-Use optimized JPEGs with enough resolution for large screens. Review the crop at mobile and desktop widths and update the corresponding `alt` text in `index.html` to describe the replacement. Use images you have permission to publish.
+Use optimized JPEGs with enough resolution for large screens. Review the crop at mobile and desktop widths and update the corresponding `alt` text wherever the image appears in the HTML files. Use images you have permission to publish.
 
 ## Contact behavior
 

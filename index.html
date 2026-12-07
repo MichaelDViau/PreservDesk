@@ -20,71 +20,50 @@
     <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./css/styles.css" />
     <title>PreservDesk | Property Preservation Operations Support</title>
+    <script src="./js/navigation.js" defer></script>
     <script src="./js/inquiry.js" defer></script>
     <script src="./js/main.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="brand" href="#" aria-label="PreservDesk home">
-          <img src="./assets/brand/mark.svg" alt="" width="46" height="46" />
-          <span
-            >Preserv<span class="brand-desk">Desk</span
-            ><small>PROPERTY PRESERVATION OPERATIONS</small></span
-          >
-        </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open navigation"
-          aria-controls="main-navigation"
-          aria-expanded="false"
-        >
-          <span></span><span></span>
-        </button>
-        <nav
-          class="main-navigation"
-          id="main-navigation"
-          aria-label="Main navigation"
-        >
-          <a href="#services">What we do</a>
-          <a href="#process">How it works</a>
-          <a href="#about">Why PreservDesk</a>
-          <a class="button button-small" href="#contact"
-            >Let’s talk <span class="arrow-icon" aria-hidden="true"></span
-          ></a>
-        </nav>
-      </div>
-    </header>
+    <!-- Shared header markup and scroll behavior live in js/navigation.js. -->
+    <preservdesk-header data-page="home">
+      <nav class="navigation-fallback" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./products.html">Products</a>
+        <a href="./services.html">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </preservdesk-header>
 
     <main id="main">
       <!-- HERO: replace the photograph in assets/images/hero-property.jpg. -->
       <section class="hero container" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow">
-            <span class="olive-line"></span> YOUR PROPERTY PRESERVATION PARTNER
+            <span class="olive-line"></span> 100% NORTH AMERICAN TEAM
           </p>
           <h1 id="hero-title">
             Your work orders.<br /><em>Under control.</em>
           </h1>
           <p class="hero-description">
             Processing, bids, and operations support for property preservation
-            contractors. We handle the desk work, so you can focus on the field.
+            contractors. Backed by 7+ years of experience, our entire team is
+            based in North America—so you can focus on the field.
           </p>
           <div class="hero-actions">
             <a class="button" href="#contact"
               >Let’s get to work
               <span class="arrow-icon" aria-hidden="true"></span
             ></a>
-            <a class="text-link" href="#services"
+            <a class="text-link" href="./services.html"
               >Explore our services <span aria-hidden="true">↓</span></a
             >
           </div>
           <div class="hero-note">
-            <span class="check-circle" aria-hidden="true">✓</span> Behind every
-            work order. With you at every step.
+            <span class="check-circle" aria-hidden="true">✓</span> North
+            America–based. No overseas bidding or processing.
           </div>
         </div>
         <div class="hero-visual">
@@ -107,7 +86,11 @@
 
       <div class="service-strip" aria-label="Our focus">
         <div class="container strip-inner">
-          <p>YOUR BACK OFFICE.<br /><strong>Moving things forward.</strong></p>
+          <p>
+            100% NORTH AMERICA–BASED.<br /><strong
+              >7+ years behind the work.</strong
+            >
+          </p>
           <span>Work order processing</span><span>Bid preparation</span
           ><span>Contractor follow-ups</span
           ><span>Photo &amp; quality review</span>
@@ -137,8 +120,8 @@
           <div class="services-intro">
             <span class="mini-mark arrow-icon" aria-hidden="true"></span>
             <p>A dedicated desk<br />for your daily operations.</p>
-            <a class="text-link" href="#contact"
-              >Find your support
+            <a class="text-link" href="./services.html"
+              >See all services
               <span class="arrow-icon" aria-hidden="true"></span
             ></a>
           </div>
@@ -146,7 +129,11 @@
             <article class="service-row">
               <span class="service-number">01</span>
               <div>
-                <h3>Work order processing</h3>
+                <h3>
+                  <a href="./services.html#account-support"
+                    >Work order &amp; account support</a
+                  >
+                </h3>
                 <p>
                   Review requirements, organize the details, and prepare work
                   orders for the next step. Keep submissions complete and the
@@ -158,7 +145,9 @@
             <article class="service-row">
               <span class="service-number">02</span>
               <div>
-                <h3>Bids &amp; estimates</h3>
+                <h3>
+                  <a href="./services.html#bid-support">Bids &amp; estimates</a>
+                </h3>
                 <p>
                   Turn field notes, measurements, and photos into organized bids
                   with clear scope and supporting documentation.
@@ -169,7 +158,11 @@
             <article class="service-row">
               <span class="service-number">03</span>
               <div>
-                <h3>Dispatch &amp; follow-ups</h3>
+                <h3>
+                  <a href="./services.html#contractor-support"
+                    >Dispatch &amp; follow-ups</a
+                  >
+                </h3>
                 <p>
                   Send work to contractors, follow up on due dates, request
                   updates, and flag outstanding items before they get lost in
@@ -181,7 +174,11 @@
             <article class="service-row">
               <span class="service-number">04</span>
               <div>
-                <h3>Photos, QC &amp; denied items</h3>
+                <h3>
+                  <a href="./services.html#completion-support"
+                    >Photos, QC &amp; denied items</a
+                  >
+                </h3>
                 <p>
                   Organize before, during, and after photos. Check
                   documentation, identify missing details, and help prepare
@@ -192,6 +189,25 @@
             </article>
           </div>
         </div>
+      </section>
+
+      <section
+        class="products-callout container"
+        aria-labelledby="products-preview-title"
+      >
+        <div>
+          <p class="eyebrow">WHAT COMES BACK TO YOUR DESK</p>
+          <h2 id="products-preview-title">
+            Clear files. Supported bids. Organized photos.
+          </h2>
+          <p>
+            Take a closer look at the deliverables we prepare for your workflow.
+          </p>
+        </div>
+        <a class="button" href="./products.html"
+          >Explore our products
+          <span class="arrow-icon" aria-hidden="true"></span
+        ></a>
       </section>
 
       <!-- ABOUT PHOTO: replace with an approved photograph of your team or office. -->
@@ -208,16 +224,20 @@
           </div>
           <div class="about-copy">
             <p class="eyebrow">02 / THE PRESERVDESK APPROACH</p>
-            <h2 id="about-title">In the field, you have enough to handle.</h2>
-            <p class="lead">Your back office should make the day easier.</p>
+            <h2 id="about-title">
+              An experienced desk.<br />A North American team.
+            </h2>
+            <p class="lead">100% of our team. 7+ years of experience.</p>
             <p>
-              A photo still missing. A bid waiting for a scope. A contractor who
-              needs a reminder. Small loose ends can take up a big part of your
-              day.
+              Our entire team is located in North America. With 7+ years of
+              experience managing accounts, bids, completions, contractors, and
+              denied items, we understand the details behind your day-to-day
+              workload.
             </p>
             <p>
-              PreservDesk brings those details together, with straightforward
-              communication and support built around your workflow.
+              Your work stays with our North American team, including bid
+              preparation. We bring straightforward communication and
+              experienced support to the workflow you already use.
             </p>
             <ul class="check-list">
               <li>One place to coordinate the moving parts</li>
@@ -445,7 +465,7 @@
             ><small>PROPERTY PRESERVATION OPERATIONS</small></span
           ></a
         >
-        <p>The support behind the work.</p>
+        <p>North American team. Experienced support.</p>
         <a class="text-link" href="#main"
           >Back to top <span aria-hidden="true">↑</span></a
         >
