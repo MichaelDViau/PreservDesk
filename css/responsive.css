@@ -57,7 +57,7 @@
 
 @media (max-width: 900px) {
   body .header-inner {
-    min-height: 90px;
+    min-height: 66px;
   }
   body .menu-toggle {
     display: flex;
@@ -229,9 +229,6 @@
   }
   body .container {
     width: calc(100% - 40px);
-  }
-  body .header-inner {
-    min-height: 84px;
   }
   body .brand {
     gap: 7px;

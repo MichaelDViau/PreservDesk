@@ -12,7 +12,7 @@
         <header class="site-header">
           <div class="container header-inner">
             <a class="brand" href="./index.html" aria-label="PreservDesk home">
-              <img src="./assets/brand/mark.svg" alt="" width="46" height="46" />
+              <img src="./assets/brand/mark.svg" alt="" width="38" height="38" />
               <span>Preserv<span class="brand-desk">Desk</span><small>PROPERTY PRESERVATION OPERATIONS</small></span>
             </a>
             <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false">
@@ -63,27 +63,6 @@
       window
         .matchMedia("(min-width: 901px)")
         .addEventListener("change", closeMenu);
-
-      // Separate enter/exit thresholds prevent height changes from toggling the state repeatedly.
-      const updateHeader = () => {
-        if (window.scrollY > 100) this.classList.add("is-compact");
-        if (window.scrollY < 30) this.classList.remove("is-compact");
-      };
-      let scheduled = false;
-      window.addEventListener(
-        "scroll",
-        () => {
-          if (scheduled) return;
-          scheduled = true;
-          window.requestAnimationFrame(() => {
-            updateHeader();
-            scheduled = false;
-          });
-        },
-        { passive: true },
-      );
-      window.addEventListener("pageshow", updateHeader);
-      updateHeader();
     }
   }
 

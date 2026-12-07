@@ -203,13 +203,17 @@ preservdesk-header {
 .site-header {
   position: relative;
   z-index: 10;
-  background: var(--paper);
+  /* 20% opacity = 80% transparency; keep text and controls fully opaque. */
+  background: rgba(245, 244, 240, 0.2);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 4px 18px #15354b0e;
 }
 .header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 110px;
+  min-height: 74px;
   border-bottom: 1px solid var(--line);
 }
 .brand {
@@ -271,29 +275,11 @@ preservdesk-header {
   flex-shrink: 0;
 }
 
-/* The shared header compacts on scroll without changing the navigation order. */
-preservdesk-header .header-inner,
-preservdesk-header .brand > span,
-preservdesk-header .brand img {
-  transition:
-    min-height 0.22s ease,
-    font-size 0.22s ease,
-    width 0.22s ease,
-    height 0.22s ease;
-}
-preservdesk-header .site-header {
-  transition: box-shadow 0.22s ease;
-}
-preservdesk-header.is-compact .site-header {
-  box-shadow: 0 4px 18px #15354b0e;
-}
-preservdesk-header.is-compact .header-inner {
-  min-height: 74px;
-}
-preservdesk-header.is-compact .brand > span {
+/* A consistent compact header at every scroll position. */
+preservdesk-header .brand > span {
   font-size: 25px;
 }
-preservdesk-header.is-compact .brand img {
+preservdesk-header .brand img {
   width: 38px;
   height: 38px;
 }
@@ -307,11 +293,8 @@ body preservdesk-header .main-navigation {
   top: 100%;
 }
 @media (max-width: 900px) {
-  body preservdesk-header.is-compact .header-inner {
-    min-height: 66px;
-  }
   body preservdesk-header .main-navigation {
-    max-height: calc(100dvh - 90px);
+    max-height: calc(100dvh - 66px);
     overflow-y: auto;
     overscroll-behavior: contain;
   }
@@ -329,10 +312,10 @@ body preservdesk-header .main-navigation {
   body .products-callout h2 {
     font-size: 29px;
   }
-  body preservdesk-header.is-compact .brand > span {
+  body preservdesk-header .brand > span {
     font-size: 23px;
   }
-  body preservdesk-header.is-compact .brand img {
+  body preservdesk-header .brand img {
     width: 32px;
     height: 32px;
   }

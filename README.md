@@ -23,7 +23,7 @@ For publication, upload all three HTML files (`index.html`, `products.html`, and
 | `services.html`             | Service scope and operational support                                 |
 | `css/styles.css`            | Colors, typography, layout, and interaction states                    |
 | `css/responsive.css`        | Tablet and phone layouts, plus reduced-motion preferences             |
-| `js/navigation.js`          | Shared header, page links, mobile menu, and compact header on scroll  |
+| `js/navigation.js`          | Shared compact header, page links, and mobile menu                    |
 | `js/main.js`                | Optional page interactions: inquiry form, privacy dialog, footer year |
 | `js/inquiry.js`             | Contact address and encoded email-draft formatting                    |
 | `assets/brand/`             | Full horizontal logo, separate house mark, and favicon                |
@@ -31,7 +31,7 @@ For publication, upload all three HTML files (`index.html`, `products.html`, and
 | `BRAND.md`                  | Palette, mark usage, and writing guidance                             |
 | `docs/competitor-review.md` | Research status, owner-confirmed scope, and source-review next steps  |
 
-The JavaScript files load as classic deferred scripts. Each page uses the shared `<preservdesk-header>` custom element, defined in `js/navigation.js`. Its `data-page` attribute (`home`, `products`, or `services`) identifies the current navigation item. The header stays at the top while scrolling and switches to a compact layout after scrolling down. Edit shared header markup and behavior in that one JavaScript file rather than duplicating it across HTML pages.
+The JavaScript files load as classic deferred scripts. Each page uses the shared `<preservdesk-header>` custom element, defined in `js/navigation.js`. Its `data-page` attribute (`home`, `products`, or `services`) identifies the current navigation item. The header stays at the top while scrolling and keeps the same compact size throughout. Its background is 80% transparent (20% opaque). Edit shared header markup and menu behavior in that one JavaScript file rather than duplicating it across HTML pages; edit its appearance in `css/styles.css` and `css/responsive.css`.
 
 Load `js/inquiry.js` before `js/main.js`. The inquiry helper exposes `window.PreservDeskInquiry`, which the page interactions use to prepare email drafts. `main.js` checks whether the inquiry form and privacy-dialog controls exist, so pages without those elements can share the script. Keep the script order when editing pages. No module loader, framework, HTML-fetch step, or Node.js server is required.
 
