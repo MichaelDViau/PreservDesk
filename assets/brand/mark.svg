@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <title>PreservDesk house mark</title>
+  <path d="M12 36 40 13l28 23" stroke="#15354B" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M20 34v28h40V34" stroke="#15354B" stroke-width="5"/>
+  <path fill="#15354B" d="M29 33h8v8h-8zm14 0h8v8h-8zM29 47h8v8h-8zm14 0h8v8h-8z"/>
+  <path d="M12 71h56" stroke="#65764C" stroke-width="3"/>
+</svg>

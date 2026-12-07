@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" fill="none" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">PreservDesk — Property Preservation Operations</title>
+  <g transform="translate(0 8)">
+    <path d="M12 36 40 13l28 23" stroke="#15354B" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M20 34v28h40V34" stroke="#15354B" stroke-width="5"/>
+    <path fill="#15354B" d="M29 33h8v8h-8zm14 0h8v8h-8zM29 47h8v8h-8zm14 0h8v8h-8z"/>
+    <path d="M12 71h56" stroke="#65764C" stroke-width="3"/>
+  </g>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="94" y="55" fill="#15354B" font-size="42" font-weight="750" letter-spacing="-1.7">Preserv<tspan fill="#454545" font-weight="600">Desk</tspan></text>
+    <text x="96" y="76" fill="#15354B" font-size="8.7" font-weight="500" letter-spacing="1.9">PROPERTY PRESERVATION OPERATIONS</text>
+  </g>
+</svg>

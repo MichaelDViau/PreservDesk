@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <title>PreservDesk</title>
+  <rect width="80" height="80" rx="14" fill="#F5F4F0"/>
+  <path d="M14 35 40 14l26 21M21 33v28h38V33" stroke="#15354B" stroke-width="5" stroke-linejoin="miter"/>
+  <path fill="#15354B" d="M29 33h8v8h-8zm14 0h8v8h-8zM29 47h8v8h-8zm14 0h8v8h-8z"/>
+  <path d="M14 69h52" stroke="#65764C" stroke-width="3"/>
+</svg>
