@@ -21,12 +21,14 @@
     <link rel="stylesheet" href="./css/styles.css" />
     <link rel="stylesheet" href="./css/pages.css" />
     <link rel="stylesheet" href="./css/gallery.css" />
+    <link rel="stylesheet" href="./css/modern.css" />
     <title>Property Preservation Processing &amp; Bids | PreservDesk</title>
     <script src="./js/navigation.js" defer></script>
     <script src="./js/inquiry.js" defer></script>
     <script src="./js/gallery-data.js" defer></script>
     <script src="./js/gallery.js" defer></script>
     <script src="./js/main.js" defer></script>
+    <script src="./js/modern.js" defer></script>
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary" />
@@ -104,6 +106,7 @@
       </div>
       <section
         class="detail-hero services-page-hero container"
+        data-reveal
         aria-labelledby="services-title"
       >
         <div class="detail-hero-copy">
@@ -120,9 +123,17 @@
             contractors, and organizing completion files.
           </p>
           <p class="detail-intro">
-            We track account status and missing information so you can spend
-            less time chasing updates. Choose the tasks you need help with.
+            When something is missing or unclear, we ask questions, follow up
+            with your contractors, and keep you informed.
           </p>
+          <div class="team-promise">
+            <p class="eyebrow">100% NORTH AMERICA-BASED</p>
+            <strong>Your work stays with our team.</strong>
+            <p>
+              Processing, bids, and follow-ups are handled by our North American
+              team. No offshore outsourcing.
+            </p>
+          </div>
           <a class="button" href="./index.html#contact"
             >Request support <span class="arrow-icon" aria-hidden="true"></span
           ></a>
@@ -135,13 +146,7 @@
           </p>
           <div class="service-hero-rule"></div>
           <p class="service-hero-location">
-            100% North America–based.<br /><strong
-              >The whole team. Every bid.</strong
-            >
-          </p>
-          <p class="service-hero-note">
-            All bidding is handled by our North America–based team. No overseas
-            bid outsourcing.
+            Our whole team.<br /><strong>Working on your accounts.</strong>
           </p>
         </div>
       </section>
@@ -159,6 +164,7 @@
 
       <section
         class="service-detail container"
+        data-reveal
         id="account-support"
         aria-labelledby="accounts-title"
       >
@@ -199,6 +205,7 @@
       <div class="service-detail-band">
         <section
           class="service-detail container"
+          data-reveal
           id="bid-support"
           aria-labelledby="bid-service-title"
         >
@@ -243,6 +250,7 @@
 
       <section
         class="service-detail container"
+        data-reveal
         id="contractor-support"
         aria-labelledby="dispatch-title"
       >
@@ -285,6 +293,7 @@
       <div class="service-detail-band">
         <section
           class="service-detail container"
+          data-reveal
           id="completion-support"
           aria-labelledby="completions-title"
         >
@@ -326,6 +335,7 @@
 
       <section
         class="service-detail container"
+        data-reveal
         id="denied-support"
         aria-labelledby="corrections-title"
       >
@@ -368,6 +378,7 @@
 
       <section
         class="proof-section container"
+        data-reveal
         aria-labelledby="services-gallery-title"
       >
         <div class="section-heading">
@@ -424,7 +435,7 @@
         ></a>
       </section>
 
-      <section class="detail-next">
+      <section class="detail-next" data-reveal>
         <div class="container detail-next-layout">
           <div>
             <p class="eyebrow">HOW TO GET STARTED</p>
@@ -468,7 +479,11 @@
           </div>
         </div>
       </section>
-      <section class="detail-cta container" aria-labelledby="services-cta">
+      <section
+        class="detail-cta container"
+        aria-labelledby="services-cta"
+        data-reveal
+      >
         <p class="eyebrow">YOUR NEXT STEP</p>
         <h2 id="services-cta">Need help with<br />your work orders?</h2>
         <p>

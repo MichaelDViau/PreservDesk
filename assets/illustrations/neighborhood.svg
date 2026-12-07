@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" fill="none" role="img" aria-labelledby="neighborhood-title neighborhood-description">
+  <title id="neighborhood-title">A quiet North American neighborhood</title>
+  <desc id="neighborhood-description">Three detached homes with gabled roofs, front porches, tidy landscaping, and a path leading to a warm white two-story home.</desc>
+  <defs>
+    <pattern id="siding" width="16" height="15" patternUnits="userSpaceOnUse">
+      <path fill="#F9F7F0" d="M0 0h16v15H0z"/>
+      <path d="M0 14.5h16" stroke="#DCDDD3" stroke-width="1"/>
+    </pattern>
+    <pattern id="neighbor-siding" width="16" height="13" patternUnits="userSpaceOnUse">
+      <path fill="#E7E8DE" d="M0 0h16v13H0z"/>
+      <path d="M0 12.5h16" stroke="#CED3C7" stroke-width="1"/>
+    </pattern>
+    <pattern id="brick" width="32" height="16" patternUnits="userSpaceOnUse">
+      <path fill="#C8B5A0" d="M0 0h32v16H0z"/>
+      <path d="M0 8h32M0 16h32M16 0v8M0 8v8M32 8v8" stroke="#E7DED0" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="roof-seams" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-29)">
+      <path fill="#244556" d="M0 0h22v22H0z"/>
+      <path d="M0 0v22" stroke="#42606D" stroke-width="1"/>
+    </pattern>
+    <symbol id="window" viewBox="0 0 56 82">
+      <path fill="#F8F6ED" stroke="#15354B" stroke-width="2" d="M1 1h54v78H1z"/>
+      <path class="window-glass" fill="#B9D0D0" d="M7 7h42v64H7z"/>
+      <path fill="#DEE9E3" fill-opacity=".7" d="M7 7h42L7 49V7Z"/>
+      <path d="M28 7v64M7 39h42" stroke="#F7F5EC" stroke-width="3"/>
+      <path d="M0 79h56" stroke="#15354B" stroke-width="3"/>
+    </symbol>
+    <symbol id="small-window" viewBox="0 0 44 58">
+      <path fill="#F8F6ED" stroke="#36505B" stroke-width="1.8" d="M1 1h42v54H1z"/>
+      <path class="window-glass" fill="#B4C8C8" d="M6 6h32v42H6z"/>
+      <path d="M22 6v42M6 27h32" stroke="#F8F6ED" stroke-width="2.5"/>
+      <path d="M0 55h44" stroke="#36505B" stroke-width="2.5"/>
+    </symbol>
+    <style>
+      .cloud-one { animation: cloud-drift 20s ease-in-out infinite alternate; }
+      .cloud-two { animation: cloud-drift 26s ease-in-out infinite alternate-reverse; }
+      .foliage { transform-box: fill-box; transform-origin: 50% 100%; animation: leaf-sway 8s ease-in-out infinite; }
+      .foliage-right { animation-delay: -3s; }
+      .window-glass { animation: window-light 12s ease-in-out infinite; }
+      @keyframes cloud-drift { from { transform: translateX(-8px); } to { transform: translateX(12px); } }
+      @keyframes leaf-sway { 0%, 100% { transform: rotate(-.5deg); } 50% { transform: rotate(.5deg); } }
+      @keyframes window-light { 0%, 100% { fill: #B9D0D0; } 50% { fill: #C6D5CE; } }
+      @media (prefers-reduced-motion: reduce) {
+        .cloud-one, .cloud-two, .foliage, .window-glass { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- A restrained sky, with moving clouds well behind the buildings. -->
+  <ellipse cx="498" cy="358" rx="398" ry="300" fill="#F0EDE3"/>
+  <circle cx="716" cy="159" r="52" fill="#E7DEBF" fill-opacity=".7"/>
+  <g class="cloud-one" fill="#FFFEF8" fill-opacity=".92">
+    <path d="M105 188c0-12 10-21 22-21 5-19 21-32 42-32 22 0 40 15 44 36 17-3 31 5 36 17H105Z"/>
+    <path d="M289 114c0-10 9-19 20-19 4-14 17-24 33-24 18 0 33 12 36 29 12-2 22 3 27 14H289Z"/>
+  </g>
+  <g class="cloud-two" fill="#FFFEF8" fill-opacity=".82">
+    <path d="M742 247c0-11 9-20 20-20 5-18 20-29 38-29 20 0 37 14 40 33 15-2 29 5 33 16H742Z"/>
+  </g>
+
+  <!-- Landscape planes keep the buildings grounded without a heavy frame. -->
+  <path d="M56 533c99-45 205-44 300-15 130-49 287-42 431-10 55 12 92 29 117 45-141 55-279 83-423 80-153-3-301-35-425-100Z" fill="#DCE1CF"/>
+  <path d="M89 565c148-26 247-35 399-22 167-13 295-2 397 23-104 55-257 84-409 78-159-6-280-27-387-79Z" fill="#E6E7DA"/>
+  <path d="M99 579c102 29 220 42 346 43M724 602c54-6 101-16 143-30" stroke="#C9D1BE" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Left neighbor: a small clapboard home with a brick foundation. -->
+  <g stroke-linejoin="round">
+    <path d="M76 359h244v163H76z" fill="url(#neighbor-siding)" stroke="#768A86" stroke-width="1.5"/>
+    <path d="m61 360 107-101 172 101H61Z" fill="#58706F" stroke="#36505B" stroke-width="2"/>
+    <path d="m77 360 91-85 144 85" stroke="#84938C" stroke-width="2"/>
+    <path d="M284 301v-45h23v59" fill="#C4B5A3" stroke="#768A86" stroke-width="1.5"/>
+    <path d="M279 256h33" stroke="#768A86" stroke-width="5"/>
+    <path d="M77 504h243v23H77z" fill="url(#brick)"/>
+    <use href="#small-window" x="99" y="385" width="44" height="58"/>
+    <use href="#small-window" x="237" y="385" width="44" height="58"/>
+    <path fill="#667C79" stroke="#36505B" stroke-width="1.5" d="M170 424h43v80h-43z"/>
+    <path fill="#C8D7D1" stroke="#E7E8DE" stroke-width="2" d="M180 433h23v31h-23z"/>
+    <circle cx="203" cy="477" r="2" fill="#D9C69A"/>
+    <path d="M145 417h93l-10-15h-73l-10 15Z" fill="#58706F" stroke="#36505B" stroke-width="1.5"/>
+    <path d="M152 417v87m78-87v87" stroke="#F8F7EE" stroke-width="7"/>
+    <path d="M146 507h90v9h-90zM140 516h102v9H140z" fill="#D4D0C2" stroke="#AAB5AA" stroke-width="1"/>
+    <path d="M165 525h47l15 31-78-1 16-30Z" fill="#D2CEBF"/>
+  </g>
+
+  <!-- Right neighbor sits further back, leaving the main home in focus. -->
+  <g stroke-linejoin="round">
+    <path d="M737 363h151v161H737z" fill="#D4DBC9" stroke="#7D8E80" stroke-width="1.5"/>
+    <path d="m716 364 96-109 97 109H716Z" fill="#59706C" stroke="#36505B" stroke-width="2"/>
+    <path d="m739 357 73-82 74 82" stroke="#91A093" stroke-width="2"/>
+    <path d="M786 325h52v38h-52z" fill="#F1EFE3" stroke="#7D8E80" stroke-width="1.5"/>
+    <path d="M798 333h28v22h-28z" fill="#B7CCC7"/>
+    <path d="M812 333v22" stroke="#F1EFE3" stroke-width="2"/>
+    <path d="M745 381h135m-135 15h135m-135 15h135m-135 15h135m-135 15h135m-135 15h135m-135 15h135m-135 15h135m-135 15h135" stroke="#BCC8B6" stroke-width="1"/>
+    <use href="#small-window" x="756" y="392" width="38" height="51"/>
+    <use href="#small-window" x="834" y="392" width="38" height="51"/>
+    <path d="M800 444h28v80h-28z" fill="#637D77" stroke="#36505B" stroke-width="1.5"/>
+    <path d="M805 452h18v25h-18z" fill="#B7CCC7"/>
+    <circle cx="820" cy="490" r="1.8" fill="#D9C69A"/>
+    <path d="M789 524h49v9h-49zM785 533h57v8h-57z" fill="#D4D0C2" stroke="#AAB5AA" stroke-width="1"/>
+  </g>
+
+  <!-- Main home: a front gable, standing-seam roof, and open front porch. -->
+  <g stroke-linejoin="round">
+    <path d="M358 565h418v20H358z" fill="#C5C9BC"/>
+    <path d="M650 376h150v191H650z" fill="url(#siding)" stroke="#637D7D" stroke-width="2"/>
+    <path d="m633 377 92-110 93 110H633Z" fill="url(#roof-seams)" stroke="#15354B" stroke-width="3"/>
+    <path d="m648 378 77-91 78 91" stroke="#E3E2D5" stroke-width="5"/>
+    <path d="M651 550h149v21H651z" fill="url(#brick)"/>
+    <use href="#window" x="719" y="405" width="56" height="82"/>
+    <path d="M365 307 524 177l178 130v258H365V307Z" fill="url(#siding)" stroke="#5B7479" stroke-width="2"/>
+    <path d="m341 312 182-161 204 161h-31L524 177 374 312h-33Z" fill="#15354B"/>
+    <path d="m352 313 172-149 191 149" stroke="#365868" stroke-width="2"/>
+    <path d="m373 310 151-133 173 133" stroke="#F4F1E6" stroke-width="7"/>
+    <path d="M633 224v-68h28v89" fill="url(#brick)" stroke="#6B7C7A" stroke-width="2"/>
+    <path d="M628 155h38" stroke="#15354B" stroke-width="6"/>
+    <path d="M511 229h31v40h-31z" fill="#F2EFE3" stroke="#15354B" stroke-width="2"/>
+    <path d="M517 235h19v28h-19z" fill="#C2D3CD"/>
+    <path d="M526.5 235v28" stroke="#F2EFE3" stroke-width="2"/>
+    <path d="M497 282h59" stroke="#CCD2C6" stroke-width="2"/>
+    <use href="#window" x="399" y="329" width="56" height="82"/>
+    <use href="#window" x="494" y="329" width="56" height="82"/>
+    <use href="#window" x="590" y="329" width="56" height="82"/>
+    <path d="M388 329v76m78-76v76m17-76v76m78-76v76m18-76v76m78-76v76" stroke="#788A7B" stroke-width="7"/>
+    <path d="M365 550h338v23H365z" fill="url(#brick)"/>
+    <path d="M382 453h302v105H382z" fill="#D9DDD2" fill-opacity=".55"/>
+    <use href="#window" x="410" y="464" width="47" height="69"/>
+    <use href="#window" x="604" y="464" width="47" height="69"/>
+    <path d="M504 451h55v108h-55z" fill="#214758" stroke="#15354B" stroke-width="2"/>
+    <path d="M513 462h37v39h-37z" fill="#BCD0CA" stroke="#F0EBD9" stroke-width="2"/>
+    <path d="M531.5 463v37m-18-18h36" stroke="#F0EBD9" stroke-width="2"/>
+    <path d="M514 514h35v32h-35z" stroke="#56717B" stroke-width="1.5"/>
+    <circle cx="549" cy="511" r="2.8" fill="#D9C69A"/>
+    <path d="M484 476h-7v16h7m97-16h7v16h-7" stroke="#15354B" stroke-width="2"/>
+    <path d="M471 476h13v17h-13zm110 0h13v17h-13z" fill="#E5D5AC" stroke="#15354B" stroke-width="1.5"/>
+    <path d="M352 453h360l-23-25H375l-23 25Z" fill="url(#roof-seams)" stroke="#15354B" stroke-width="2"/>
+    <path d="M352 454h360" stroke="#F4F1E6" stroke-width="6"/>
+    <path d="M375 459v96m100-96v96m108-96v96m107-96v96" stroke="#F9F7EF" stroke-width="11"/>
+    <path d="M369 459h12m88 0h12m96 0h12m101 0h12M367 555h16m84 0h16m92 0h16m91 0h16" stroke="#D4D8CA" stroke-width="4"/>
+    <path d="M382 530h93m108 0h102M382 550h93m108 0h102" stroke="#F9F7EF" stroke-width="5"/>
+    <path d="M398 532v17m18-17v17m18-17v17m18-17v17m149-17v17m18-17v17m18-17v17m18-17v17m18-17v17" stroke="#F9F7EF" stroke-width="3"/>
+    <path d="M358 560h346v10H358z" fill="#DDDDD0" stroke="#96A393" stroke-width="1"/>
+    <path d="M481 570h101v10H481zM473 580h117v10H473zM466 590h131v9H466z" fill="#D8D5C8" stroke="#A7B1A3" stroke-width="1"/>
+  </g>
+
+  <!-- A path and clipped planting beds give the composition a quiet foreground. -->
+  <path d="M483 599h96l68 73c-60 14-124 17-191 10l-42-9 69-74Z" fill="#DAD7CA"/>
+  <path d="m483 599-69 74m165-74 68 73M461 623h140m-165 28h189" stroke="#C2C4B7" stroke-width="1.5"/>
+  <path d="M292 571c7-18 25-23 37-13 6-21 29-27 43-10 15-12 34-5 35 13 17-8 34 1 33 17-54 8-104 7-148-7Z" fill="#778764"/>
+  <path d="M623 574c0-17 16-25 29-17 7-20 30-23 40-5 16-12 33-6 37 11 17-7 35 1 37 14-47 9-95 9-143-3Z" fill="#718260"/>
+  <path d="m307 568 5-9m26 13 7-18m28 19 3-16m268 14 4-13m25 15 6-17m27 17 3-10" stroke="#A0AE8C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M340 583c22 4 46 5 72 2m231 2c28 4 54 4 78-1" stroke="#BAC6AB" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Canopies sway by half a degree; roofs and buildings remain still. -->
+  <g>
+    <path d="M168 555V374m0 84-24-27m24-17 22-27" stroke="#727E6B" stroke-width="7" stroke-linecap="round"/>
+    <g class="foliage">
+      <path d="M168 308c-28 0-44 24-40 48-20 13-25 41-10 60-6 23 14 45 38 42 15 14 41 7 46-13 25-7 31-34 16-53 12-26-1-50-21-56-5-17-14-28-29-28Z" fill="#869773"/>
+      <path d="M168 325c-9 21-13 42-10 66m26-47c8 18 10 35 7 50m-49-20c-8 13-10 26-5 37m34 2c-2 16 0 28 6 36" stroke="#A5B18F" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <path d="M143 556c15-6 32-6 48 0" stroke="#B8C3A8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M850 576V419m0 65 23-27m-23-12-20-22" stroke="#727E6B" stroke-width="7" stroke-linecap="round"/>
+    <g class="foliage foliage-right">
+      <path d="M851 337c-21 0-36 19-36 39-22 8-32 31-20 51-12 21 2 48 26 48 13 19 38 17 50-1 25 2 43-20 36-42 11-17 5-41-14-51-2-26-20-44-42-44Z" fill="#7A8C68"/>
+      <path d="M844 356c-6 17-7 35-4 55m30-42c8 17 11 35 6 51m-57-15c-4 13-4 23 1 33m31-7c-1 14 1 24 5 32" stroke="#A1AE88" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <path d="M826 578c15-6 33-6 50 0" stroke="#B8C3A8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M229 599h38m454 30h27m-497 18h18" stroke="#C4CDB8" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -2,6 +2,16 @@
 
 A responsive, three-page website for property preservation processing, bids, and operations support. The site uses plain HTML, CSS, and JavaScript with no dependencies, Node.js requirement, or build step.
 
+## Modern visual direction
+
+The `modern-north-american-site` branch includes a separate modern design: bold sans-serif headings, softer image frames, an animated architectural illustration, and gentle section reveals. The original warm design remains on `warmer-site-and-seo`.
+
+- `css/modern.css` contains the modern visual overrides and animation styles. It loads after the shared styles on all three pages.
+- `js/modern.js` progressively adds section reveals to elements with `data-reveal`. Content stays visible when JavaScript is disabled or reduced motion is requested.
+- `assets/illustrations/neighborhood.svg` contains the house illustration and its subtle cloud, tree, and window animations. These animations also respect reduced-motion preferences. This is illustrative artwork, not a photograph of completed client work.
+
+The shared navigation keeps its fixed compact size, sticky position, and 80% transparent background. Photo slots are still configured in `js/gallery-data.js`.
+
 ## Develop locally
 
 Open `index.html` directly in a browser. Keep the `css/`, `js/`, and `assets/` directories beside it so styles, interactions, and images load correctly.
