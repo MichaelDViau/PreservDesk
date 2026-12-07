@@ -160,7 +160,8 @@ h3 {
   width: 18px;
   height: 18px;
   background: currentColor;
-  mask: url("/assets/brand/arrow-up-right.svg") center / contain no-repeat;
+  /* Inline mask also works when index.html is opened directly from disk. */
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M5 19 19 5M5 5h14v14' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .button-small {
   min-height: 43px;

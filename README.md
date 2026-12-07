@@ -1,25 +1,18 @@
 # PreservDesk
 
-A responsive, single-page website for property preservation processing, bids, and operations support. The site uses plain HTML, CSS, and JavaScript; Vite provides the local development server and production build.
+A responsive, single-page website for property preservation processing, bids, and operations support. The site uses plain HTML, CSS, and JavaScript with no dependencies or build step.
 
 ## Develop locally
 
-Use Node.js 24 LTS and npm. From the repository root:
+Open `index.html` directly in a browser. Keep the `css/`, `js/`, and `assets/` directories beside it so styles, interactions, and images load correctly.
+
+If you prefer to use a local HTTP server and already have Python installed, run this optional command from the repository root:
 
 ```sh
-npm ci --cache /workspace/.npm-cache
-npm run dev -- --port 3000
+python3 -m http.server 3000
 ```
 
-The cache location above works in the cloud environment, where the home directory is not writable. On another computer, omit `--cache /workspace/.npm-cache` to use npm's default cache. The development server listens on all interfaces; open the address provided by your development environment.
-
-```sh
-npm test
-npm run build
-npm run preview -- --port 3000
-```
-
-`npm test` runs the existing Node test suite for email-draft formatting and encoding. `npm run build` generates the production site in `dist/`. The preview command serves that build for local verification; deploy the contents of `dist/` to a static host when ready to publish.
+For publication, upload `index.html` and the complete `css/`, `js/`, and `assets/` directories to any static hosting service. All website asset paths are relative, so the same files work at a domain root or inside a subfolder without configuration changes.
 
 ## Edit the website
 
@@ -33,9 +26,10 @@ npm run preview -- --port 3000
 | `assets/brand/`         | Full horizontal logo, separate house mark, and favicon                  |
 | `assets/images/`        | Replaceable website photographs                                         |
 | `BRAND.md`              | Palette, mark usage, and writing guidance                               |
-| `tests/inquiry.test.js` | Email-draft tests                                                       |
 
-The contact address is **perservdesk@gmail.com**. If it changes, update `js/inquiry.js` and the visible address and email links in `index.html`, then update the tests.
+The JavaScript files load as classic deferred scripts, with `js/inquiry.js` loaded before `js/main.js`. The inquiry helper exposes `window.PreservDeskInquiry`, which the page interactions use to prepare email drafts. Keep this script order when editing the page.
+
+The contact address is **perservdesk@gmail.com**. If it changes, update `js/inquiry.js` and the visible address and email links in `index.html`.
 
 ## Replace the photographs
 
