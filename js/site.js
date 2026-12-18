@@ -149,11 +149,6 @@
         track.append(ul);
       });
       st.querySelector(".s-view").append(track);
-      const pb = st.querySelector(".s-pause");
-      pb.addEventListener("click", () => {
-        const off = st.classList.toggle("paused");
-        pb.setAttribute("aria-pressed", off); pb.textContent = off ? "Play" : "Pause";
-      });
     }
   }
 
@@ -180,11 +175,6 @@
       track.append(ul);
     });
     view.append(track);
-    const pb = mq.querySelector(".m-pause");
-    pb.addEventListener("click", () => {
-      const off = mq.classList.toggle("paused");
-      pb.setAttribute("aria-pressed", off); pb.textContent = off ? "Play" : "Pause";
-    });
   }
 
   d.querySelectorAll("[data-year]").forEach((n) => { n.textContent = new Date().getFullYear(); });
