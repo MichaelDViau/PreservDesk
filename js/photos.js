@@ -100,3 +100,32 @@ window.PD_PHOTOS = {
     ]
   }
 };
+
+/*
+  COMPANY LOGO STRIP (home page, slides slowly right to left)
+  - Each line is one company. With logo "" the company name is shown as text.
+  - To show a logo: save it (PNG, SVG or WebP, about 300 px wide, transparent or white background)
+    in assets/images/logos/ and set logo: "safeguard.png".
+  - Only add a company or logo you are allowed to show. Logos are trademarks of their owners;
+    get permission or confirm brand-usage rules first. Delete a line to remove a company.
+*/
+window.PD_CLIENTS = [
+  { name: "MCS", logo: "" },
+  { name: "Safeguard Properties", logo: "" },
+  { name: "MSI", logo: "" },
+  { name: "Five Brothers", logo: "" },
+  { name: "ServiceLink", logo: "" },
+  { name: "Xome", logo: "" },
+  { name: "NFR", logo: "" },
+  { name: "PPW", logo: "" },
+  { name: "Cyprexx", logo: "" },
+  { name: "Altisource", logo: "" },
+  { name: "Carrington Property Services", logo: "" },
+  { name: "RK Management Group", logo: "" },
+  { name: "Northsight Management", logo: "" },
+  { name: "SingleSource", logo: "" },
+  { name: "National Field Network", logo: "" },
+  { name: "Sand Castle Field Services", logo: "" },
+  { name: "Aim Your Way", logo: "" },
+  { name: "EZ Inspections", logo: "" }
+];

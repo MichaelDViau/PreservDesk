@@ -126,5 +126,35 @@
     });
   }
 
+  /* Company strip: slow right-to-left slide (CSS), list from js/photos.js. Pausable; static when reduced motion is on. */
+  const mq = d.querySelector("[data-marquee]");
+  if (mq && window.PD_CLIENTS) {
+    const view = mq.querySelector(".m-view");
+    const track = d.createElement("div");
+    track.className = "m-track";
+    [0, 1].forEach((copy) => {
+      const ul = d.createElement("ul");
+      if (copy) ul.setAttribute("aria-hidden", "true");
+      window.PD_CLIENTS.forEach((c) => {
+        const li = d.createElement("li");
+        if (c.logo) {
+          const img = d.createElement("img");
+          img.src = root + "assets/images/logos/" + c.logo;
+          img.alt = copy ? "" : c.name;
+          img.height = 36; img.width = 120; img.loading = "lazy";
+          li.append(img);
+        } else li.textContent = c.name;
+        ul.append(li);
+      });
+      track.append(ul);
+    });
+    view.append(track);
+    const pb = mq.querySelector(".m-pause");
+    pb.addEventListener("click", () => {
+      const off = mq.classList.toggle("paused");
+      pb.setAttribute("aria-pressed", off); pb.textContent = off ? "Play" : "Pause";
+    });
+  }
+
   d.querySelectorAll("[data-year]").forEach((n) => { n.textContent = new Date().getFullYear(); });
 })();
