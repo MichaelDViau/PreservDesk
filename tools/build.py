@@ -11,11 +11,13 @@ import json, pathlib, re, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://preservdesk.com"   # CONFIRM: proposed domain, not yet verified as owned
 EMAIL = "info@preservdesk.com"
+PHONE = "+1-xxx-xxx-xxxx"      # CONFIRM: placeholder. Replace with the real number (also set WA below)
+WA = "https://wa.me/1XXXXXXXXXX"  # CONFIRM: placeholder. Format https://wa.me/<country code + number, digits only>
 NAME = "PreservDesk"
 YEAR = datetime.date.today().year
 TODAY = datetime.date.today().isoformat()
 
-NAV = [("services/", "Services"), ("our-work/", "Our work"), ("about/", "About"), ("contact/", "Contact")]
+NAV = [("services/", "Services"), ("pricing/", "Pricing"), ("our-work/", "Our work"), ("about/", "About"), ("contact/", "Contact")]
 SERVICES = [
     ("property-preservation-bid-processing/", "Bid Processing"),
     ("property-preservation-completion-processing/", "Completion Processing"),
@@ -39,7 +41,7 @@ def render(meta, body, root):
     path = meta["path"]
     url = SITE + path
     esc = lambda s: s.replace('"', "&quot;")
-    body = re.sub(r"\[\[gallery ([^\]]+)\]\]", gallery, body).replace("{{root}}", root).replace("{{email}}", EMAIL)
+    body = re.sub(r"\[\[gallery ([^\]]+)\]\]", gallery, body).replace("{{root}}", root).replace("{{email}}", EMAIL).replace("{{phone}}", PHONE).replace("{{wa}}", WA)
     org = {"@type": "Organization", "@id": SITE + "/#org", "name": NAME, "url": SITE + "/", "email": EMAIL,
            "logo": SITE + "/assets/brand/mark.svg", "areaServed": {"@type": "Country", "name": "United States"},
            "description": "Property preservation processing, bid processing, completion processing and account management for U.S. property preservation companies, by a North American team."}
@@ -99,14 +101,14 @@ def render(meta, body, root):
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="foot-grid">
-<div><p class="brand foot-brand">PreservDesk</p><p>Property preservation processing and account management, by a North American team.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+<div><p class="brand foot-brand">PreservDesk</p><p>Property preservation processing and account management, by a North American team.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a><br>{PHONE}<br><a href="{WA}" rel="noopener">WhatsApp us</a></p></div>
 <div><h2>Services</h2><ul>{foot_svc}</ul></div>
-<div><h2>Company</h2><ul><li><a href="{root}about/">About</a></li><li><a href="{root}our-work/">Our work</a></li><li><a href="{root}services/">All services</a></li><li><a href="{root}contact/">Contact</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="{root}pricing/">Pricing</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}our-work/">Our work</a></li><li><a href="{root}services/">All services</a></li><li><a href="{root}contact/">Contact</a></li></ul></div>
 <div><h2>Legal</h2><ul>{foot_legal}</ul></div>
 </div>
-<p class="foot-base">&copy; <span data-year>{YEAR}</span> PreservDesk. All rights reserved. Platform and company names such as MCS, XOOM, ServiceLink, Xome, NFR, PPW, Safeguard Properties, MSI and Five Brothers are trademarks of their respective owners. PreservDesk is an independent company and is not affiliated with, endorsed by, or certified by either.</p>
+<p class="foot-base">&copy; <span data-year>{YEAR}</span> PreservDesk. All rights reserved. Platform and company names such as MCS, ServiceLink, Xome, NFR, PPW, Safeguard Properties, MSI and Five Brothers are trademarks of their respective owners. PreservDesk is an independent company and is not affiliated with, endorsed by, or certified by either.</p>
 </div></footer>
-<nav class="mbar" aria-label="Quick contact"><a href="mailto:{EMAIL}">Email us</a><a href="{root}contact/">Request a quote</a></nav>
+<nav class="mbar" aria-label="Quick contact"><a href="{WA}" rel="noopener">WhatsApp</a><a href="mailto:{EMAIL}">Email</a><a href="{root}contact/">Free trial</a></nav>
 {scripts}
 </body>
 </html>
