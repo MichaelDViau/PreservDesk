@@ -40,7 +40,7 @@
         if (i) img.loading = "lazy";
         li.append(img);
       } else {
-        li.innerHTML = '<div class="ph"><span><strong>Photo placeholder</strong>' + (i + 1) + " of " + slides.length + " &middot; 4:3</span></div>";
+        li.innerHTML = '<div class="ph"><span><strong>Photo placeholder</strong>' + (i + 1) + " of " + slides.length + "</span></div>";
       }
       if (s.tag) { const t = d.createElement("span"); t.className = "tag"; t.textContent = s.tag; li.append(t); }
       track.append(li);
@@ -69,6 +69,26 @@
       if (e.key === "ArrowLeft") { e.preventDefault(); track.scrollBy({ left: -track.clientWidth }); }
     });
     update();
+
+    /* Optional autoplay: pauses on hover, focus, touch and when the tab is hidden; has a Pause button; off for reduced motion. */
+    const ms = +box.dataset.autoplay;
+    if (ms && slides.length > 1) {
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const play = d.createElement("button"); play.type = "button"; play.className = "g-play";
+      let want = !reduce, hold = false, timer;
+      const tick = () => {
+        if (!want || hold || d.hidden) return;
+        const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+        track.scrollTo({ left: end ? 0 : track.scrollLeft + track.clientWidth });
+      };
+      const sync = () => { play.textContent = want ? "Pause" : "Play"; play.setAttribute("aria-label", want ? "Pause automatic slideshow" : "Start automatic slideshow"); track.setAttribute("aria-live", want ? "off" : "polite"); };
+      play.addEventListener("click", () => { want = !want; sync(); });
+      ctl.insertBefore(play, ctl.children[2]);
+      ["mouseenter", "focusin", "touchstart"].forEach((t) => box.addEventListener(t, () => { hold = true; }, { passive: true }));
+      ["mouseleave", "focusout", "touchend"].forEach((t) => box.addEventListener(t, () => { hold = false; }, { passive: true }));
+      sync();
+      timer = setInterval(tick, ms);
+    }
   });
 
   /* Inquiry form. If data-endpoint is set in the HTML it posts there; otherwise it opens an email draft. */
