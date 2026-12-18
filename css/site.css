@@ -261,3 +261,6 @@ details[open] summary::after{content:"\2212"}
 .cols.two>ul.ticks{padding-right:28px}
 @media (max-width:760px){.cols.two>ul.ticks{padding-right:0}}
 .nav a.btn,.nav a.btn:hover,.nav a.btn:focus-visible,.nav a.btn[aria-current]{border-radius:var(--r)}
+.m-track li{padding:0 28px}
+.m-track img{height:40px;width:auto;filter:none;opacity:1}
+.m-track li:has(img){border-left:0}
