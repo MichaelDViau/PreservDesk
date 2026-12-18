@@ -126,6 +126,37 @@
     });
   }
 
+  /* Photo strip: 4 photos visible at once (2 on phones), sliding slowly right to left. Photos come from the "hero" list in js/photos.js. */
+  const st = d.querySelector("[data-strip]");
+  if (st) {
+    const list = ((lib && lib.galleries[st.dataset.strip]) || []).filter((p) => p.src);
+    if (!list.length) { st.hidden = true; }
+    else {
+      const track = d.createElement("div");
+      track.className = "s-track";
+      track.style.animationDuration = list.length * 7 + "s";
+      [0, 1].forEach((copy) => {
+        const ul = d.createElement("ul");
+        if (copy) ul.setAttribute("aria-hidden", "true");
+        list.forEach((p, i) => {
+          const li = d.createElement("li"), img = d.createElement("img");
+          img.src = root + "assets/images/gallery/" + p.src;
+          img.alt = copy ? "" : p.alt || "";
+          img.width = 640; img.height = 480; img.decoding = "async";
+          if (copy || i > 3) img.loading = "lazy";
+          li.append(img); ul.append(li);
+        });
+        track.append(ul);
+      });
+      st.querySelector(".s-view").append(track);
+      const pb = st.querySelector(".s-pause");
+      pb.addEventListener("click", () => {
+        const off = st.classList.toggle("paused");
+        pb.setAttribute("aria-pressed", off); pb.textContent = off ? "Play" : "Pause";
+      });
+    }
+  }
+
   /* Company strip: slow right-to-left slide (CSS), list from js/photos.js. Pausable; static when reduced motion is on. */
   const mq = d.querySelector("[data-marquee]");
   if (mq && window.PD_CLIENTS) {

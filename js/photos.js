@@ -15,7 +15,7 @@
 window.PD_PHOTOS = {
   hideEmptyGalleries: false,
   galleries: {
-    /* ---- Home page slideshow under the headline (slides automatically). Add 1 to 6 photos by filling in src; the strip stays hidden until at least one photo is set, and empty lines are skipped. Wide photos work best: about 2100 x 800 px. ---- */
+    /* ---- Home page photo strip under the headline: shows 4 photos at once (2 on phones) and slides slowly. Add up to 8; empty src lines are skipped, and the strip hides if none are set. Any landscape photo works (shown 4:3). ---- */
     "hero": [
       { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
       { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
