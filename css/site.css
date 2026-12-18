@@ -264,3 +264,6 @@ details[open] summary::after{content:"\2212"}
 .m-track li{padding:0 28px}
 .m-track img{height:40px;width:auto;filter:none;opacity:1}
 .m-track li:has(img){border-left:0}
+
+/* Smooth scrolling and GPU-composited sliders */
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.s-track,.m-track{will-change:transform;backface-visibility:hidden}}

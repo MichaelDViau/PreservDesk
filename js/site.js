@@ -118,12 +118,21 @@
         submit.disabled = true; submit.textContent = "Sending...";
         say("Sending your request...", "data-ok");
         try {
-          const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(Object.assign({}, data, { _subject: "Website inquiry: " + data.service, _template: "table", _captcha: "false" })) });
-          let j = {};
-          try { j = await r.json(); } catch (_) {}
-          if (!r.ok || j.success === false || j.success === "false") throw new Error(j.message || r.status);
+          /* FormSubmit alias endpoint (/el/...) answers a form POST with a redirect; "manual" lets us read that as success. */
+          const fd = new FormData(form);
+          fd.delete("website");
+          fd.append("_subject", "Website inquiry: " + data.service);
+          fd.append("_template", "table");
+          fd.append("_captcha", "false");
+          fd.append("_next", location.origin + location.pathname);
+          const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 30000);
+          let r;
+          try { r = await fetch(endpoint, { method: "POST", body: fd, redirect: "manual", signal: ctl.signal }); } finally { clearTimeout(t); }
+          let ok = r.type === "opaqueredirect";
+          if (!ok && r.ok) { try { const j = await r.json(); ok = j.success === true || j.success === "true"; } catch (_) {} }
+          if (!ok) throw new Error(r.status);
           form.reset();
-          say("Thank you! Your request was sent. We will reply shortly by email.", "data-ok");
+          say("Thank you! Your email was sent. We will reply shortly.", "data-ok");
         } catch (_) {
           say("Sorry, the form could not be sent. Please try again or email " + email + " directly.", "data-err");
         }
