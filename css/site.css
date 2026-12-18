@@ -195,7 +195,7 @@ th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .g-play:hover{background:var(--navy);color:#fff}
 .clients{padding:28px 0 8px;border-bottom:1px solid var(--line)}
 .clients-t{font:700 .78rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin:0 0 12px}
-.clients .small{margin:10px 0 18px;font-size:.8rem}
+.clients .small{margin:10px 0 18px;font-size:.68rem;line-height:1.5}
 .marquee{position:relative;display:flex;align-items:center;gap:12px}
 .m-view{flex:1;min-width:0;overflow:hidden;min-height:44px}
 .m-track{display:flex;width:max-content;animation:m-slide 90s linear infinite}
