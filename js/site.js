@@ -116,7 +116,7 @@
         const submit = form.querySelector("button[type=submit]");
         submit.disabled = true;
         try {
-          const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
+          const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(Object.assign({}, data, { _subject: "Website inquiry: " + data.service, _template: "table", _captcha: "false" })) });
           if (!r.ok) throw new Error(r.status);
           form.reset();
           say("Thank you. Your request was sent and we will reply by email.", "data-ok");
