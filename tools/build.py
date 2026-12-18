@@ -10,7 +10,7 @@ import json, pathlib, re, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://preservdesk.com"   # CONFIRM: proposed domain, not yet verified as owned
-EMAIL = "perservdesk@gmail.com"    # CONFIRM spelling with owner ("perserv" vs "preserv")
+EMAIL = "info@preservdesk.com"
 NAME = "PreservDesk"
 YEAR = datetime.date.today().year
 TODAY = datetime.date.today().isoformat()
