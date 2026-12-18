@@ -20,3 +20,4 @@ Yellow highlighted text on the legal pages marks items that need you or an attor
 - **14-day free trial.** Confirm the trial scope, any limits (volume, one account) and what happens after day 14, then put the terms in writing and consider adding them to the Terms of Use.
 - **24-hour coverage.** Only promise it on Premium if the team can deliver it.
 - **Pruvan.** Named on the site as a platform we work in. Confirm that is accurate.
+- **Payments.** The site says you take ACH transfer, PayPal, Stripe, credit card and more. Make sure each is set up, and name the payment providers in the Privacy Policy if they will process visitor or client data. Add payment and refund terms to the Terms of Use.
