@@ -159,22 +159,25 @@
     }
   }
 
-  /* Company strip: slow right-to-left slide (CSS), list from js/photos.js. Pausable; static when reduced motion is on. */
+  /* Company strip: slow right-to-left slide (CSS), list from js/photos.js. static when reduced motion is on. */
   const mq = d.querySelector("[data-marquee]");
   if (mq && window.PD_CLIENTS) {
     const view = mq.querySelector(".m-view");
     const track = d.createElement("div");
     track.className = "m-track";
+    const all = window.PD_CLIENTS;
+    const list = all.some((c) => c.logo) ? all.filter((c) => c.logo) : all;
+    const reps = Math.max(1, Math.ceil(10 / list.length)); /* keep each half wider than the screen so the loop has no gap */
     [0, 1].forEach((copy) => {
       const ul = d.createElement("ul");
       if (copy) ul.setAttribute("aria-hidden", "true");
-      window.PD_CLIENTS.forEach((c) => {
+      Array.from({ length: reps }, () => list).flat().forEach((c, n) => {
         const li = d.createElement("li");
         if (c.logo) {
           const img = d.createElement("img");
           img.src = root + "assets/images/logos/" + c.logo;
-          img.alt = copy ? "" : c.name;
-          img.height = 36; img.width = 120; img.loading = "lazy";
+          img.alt = copy || n >= list.length ? "" : c.name;
+          img.height = 40; img.width = 150;
           li.append(img);
         } else li.textContent = c.name;
         ul.append(li);

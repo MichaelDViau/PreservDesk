@@ -104,23 +104,25 @@ window.PD_PHOTOS = {
 
 /*
   COMPANY LOGO STRIP (home page, slides slowly right to left)
-  - Each line is one company. With logo "" the company name is shown as text.
+  - Each line is one company. When at least one company has a logo, only companies with a logo are shown
+    (so the strip looks consistent). With no logos at all, the company names are shown as text.
   - To show a logo: save it (PNG, SVG or WebP, about 300 px wide, transparent or white background)
     in assets/images/logos/ and set logo: "safeguard.png".
   - Only add a company or logo you are allowed to show. Logos are trademarks of their owners;
     get permission or confirm brand-usage rules first. Delete a line to remove a company.
 */
 window.PD_CLIENTS = [
-  { name: "MCS", logo: "" },
+  { name: "MCS", logo: "mcs.png" },
+  { name: "ServiceLink", logo: "servicelink.png" },
+  { name: "Xome", logo: "xome.png" },
+  { name: "NFR (National Field Representatives)", logo: "nfr.png" },
+  { name: "PropertyPres Wizard", logo: "propertypreswizard.png" },
+  { name: "Altisource", logo: "altisource.png" },
+  /* Names below have no logo file yet. They only appear if no company at all has a logo. */
   { name: "Safeguard Properties", logo: "" },
   { name: "MSI", logo: "" },
   { name: "Five Brothers", logo: "" },
-  { name: "ServiceLink", logo: "" },
-  { name: "Xome", logo: "" },
-  { name: "NFR", logo: "" },
-  { name: "PPW", logo: "" },
   { name: "Cyprexx", logo: "" },
-  { name: "Altisource", logo: "" },
   { name: "Carrington Property Services", logo: "" },
   { name: "RK Management Group", logo: "" },
   { name: "Northsight Management", logo: "" },
