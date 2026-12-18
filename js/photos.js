@@ -15,6 +15,14 @@
 window.PD_PHOTOS = {
   hideEmptyGalleries: false,
   galleries: {
+    /* ---- Home page slideshow under the headline (slides automatically). Wide photos work best: about 2100 x 800 px. ---- */
+    "hero": [
+      { src: "", alt: "Property preservation project photo", caption: "" },
+      { src: "", alt: "Work order processing at the desk", caption: "" },
+      { src: "", alt: "Completed property preservation work", caption: "" },
+      { src: "", alt: "Our team at work", caption: "" }
+    ],
+
     /* ---- Property preservation projects ---- */
     "before-after": [
       { src: "", alt: "Property exterior before preservation work", tag: "Before", caption: "" },

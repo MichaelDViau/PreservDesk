@@ -104,7 +104,7 @@ def render(meta, body, root):
 <div><h2>Company</h2><ul><li><a href="{root}about/">About</a></li><li><a href="{root}our-work/">Our work</a></li><li><a href="{root}services/">All services</a></li><li><a href="{root}contact/">Contact</a></li></ul></div>
 <div><h2>Legal</h2><ul>{foot_legal}</ul></div>
 </div>
-<p class="foot-base">&copy; <span data-year>{YEAR}</span> PreservDesk. All rights reserved. MCS and XOOM are trademarks of their respective owners. PreservDesk is an independent company and is not affiliated with, endorsed by, or certified by either.</p>
+<p class="foot-base">&copy; <span data-year>{YEAR}</span> PreservDesk. All rights reserved. Platform names such as MCS, XOOM, ServiceLink, Xome, NFR and PPW are trademarks of their respective owners. PreservDesk is an independent company and is not affiliated with, endorsed by, or certified by either.</p>
 </div></footer>
 <nav class="mbar" aria-label="Quick contact"><a href="mailto:{EMAIL}">Email us</a><a href="{root}contact/">Request a quote</a></nav>
 {scripts}
