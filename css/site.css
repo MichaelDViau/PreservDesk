@@ -260,3 +260,4 @@ details[open] summary::after{content:"\2212"}
 @media (max-width:760px){.sec{padding:40px 0}}
 .cols.two>ul.ticks{padding-right:28px}
 @media (max-width:760px){.cols.two>ul.ticks{padding-right:0}}
+.nav a.btn,.nav a.btn:hover,.nav a.btn:focus-visible,.nav a.btn[aria-current]{border-radius:var(--r)}
