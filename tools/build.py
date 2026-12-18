@@ -17,7 +17,7 @@ NAME = "PreservDesk"
 YEAR = datetime.date.today().year
 TODAY = datetime.date.today().isoformat()
 
-NAV = [("services/", "Services"), ("pricing/", "Pricing"), ("our-work/", "Our work"), ("about/", "About"), ("contact/", "Contact")]
+NAV = [("services/", "Services"), ("pricing/", "Pricing"), ("about/", "About"), ("contact/", "Contact")]
 SERVICES = [
     ("property-preservation-bid-processing/", "Bid Processing"),
     ("property-preservation-completion-processing/", "Completion Processing"),
@@ -103,7 +103,7 @@ def render(meta, body, root):
 <div class="foot-grid">
 <div><p class="brand foot-brand">PreservDesk</p><p>Property preservation processing and account management, by a North American team.</p><p><a href="mailto:{EMAIL}">{EMAIL}</a><br>{PHONE}<br><a href="{WA}" rel="noopener">WhatsApp us</a></p></div>
 <div><h2>Services</h2><ul>{foot_svc}</ul></div>
-<div><h2>Company</h2><ul><li><a href="{root}pricing/">Pricing</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}our-work/">Our work</a></li><li><a href="{root}services/">All services</a></li><li><a href="{root}contact/">Contact</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="{root}pricing/">Pricing</a></li><li><a href="{root}about/">About</a></li><li><a href="{root}services/">All services</a></li><li><a href="{root}contact/">Contact</a></li></ul></div>
 <div><h2>Legal</h2><ul>{foot_legal}</ul></div>
 </div>
 <p class="foot-base">&copy; <span data-year>{YEAR}</span> PreservDesk. All rights reserved. Platform and company names such as MCS, ServiceLink, Xome, NFR, PPW, Safeguard Properties, MSI and Five Brothers are trademarks of their respective owners. PreservDesk is an independent company and is not affiliated with, endorsed by, or certified by either.</p>
