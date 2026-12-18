@@ -18,11 +18,15 @@ window.PD_PHOTOS = {
     /* ---- Home page photo strip under the headline: shows 4 photos at once (2 on phones) and slides slowly. Add up to 8; empty src lines are skipped, and the strip hides if none are set. Any landscape photo works (shown 4:3). ---- */
     "hero": [
       { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
+      { src: "water-heater.jpg", alt: "Water heater and open wall at a vacant property", caption: "" },
       { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
+      { src: "sink-winterized.jpg", alt: "Sink in a winterized property with a winterization notice posted", caption: "" },
       { src: "lockbox-door.jpg", alt: "Lockbox installed on the door knob of a secured property", caption: "" },
-      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" },
-      { src: "mowing-2.jpg", alt: "Riding mower cutting the lawn at a property", caption: "" },
-      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" }
+      { src: "house-trees.jpg", alt: "Single-story house with trees and a leaf-covered yard", caption: "" },
+      { src: "compressor.jpg", alt: "Air compressor used to blow out water lines during winterization", caption: "" },
+      { src: "house-porch.jpg", alt: "Front of a house with porch and mowed lawn", caption: "" },
+      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" },
+      { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" }
     ],
 
     /* ---- Property preservation projects ---- */
@@ -33,18 +37,24 @@ window.PD_PHOTOS = {
       { src: "", alt: "Same interior room after cleanout and repair", tag: "After", caption: "" }
     ],
     "exterior": [
-      { src: "", alt: "Exterior property maintenance photo 1", caption: "" },
-      { src: "", alt: "Exterior property maintenance photo 2", caption: "" },
-      { src: "", alt: "Exterior property maintenance photo 3", caption: "" }
+      { src: "house-fascia.jpg", alt: "Brick house exterior with damaged fascia and overgrown vegetation", caption: "" },
+      { src: "house-trees.jpg", alt: "Single-story house with trees and a leaf-covered yard", caption: "" },
+      { src: "roof.jpg", alt: "Asphalt shingle roof on a vacant property", caption: "" },
+      { src: "house-porch.jpg", alt: "Front of a house with porch and mowed lawn", caption: "" }
     ],
     "interior": [
-      { src: "", alt: "Interior repair photo 1", caption: "" },
-      { src: "", alt: "Interior repair photo 2", caption: "" },
-      { src: "", alt: "Interior repair photo 3", caption: "" }
+      { src: "interior-floor.jpg", alt: "Empty room with hardwood floors and louvered closet doors", caption: "" },
+      { src: "sink-winterized.jpg", alt: "Bathroom sink with a winterization notice posted", caption: "" },
+      { src: "water-heater.jpg", alt: "Water heater and open wall section in a utility room", caption: "" },
+      { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" }
     ],
     "board-up": [
       { src: "lockbox-door.jpg", alt: "Lockbox installed on the door knob of a secured property", caption: "" },
       { src: "door-key.jpg", alt: "Door knob and key at a property being secured", caption: "" },
+      { src: "lockbox-knob.jpg", alt: "Open lockbox with keys hanging on a front door", caption: "" },
+      { src: "door-damage.jpg", alt: "Front door with forced-entry damage at the latch", caption: "" },
+      { src: "window-notices.jpg", alt: "Window at a vacant property with notices posted", caption: "" },
+      { src: "padlocks.jpg", alt: "Long-shackle padlocks on hand for securing a property", caption: "" },
       { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" }
     ],
     "lawn": [
@@ -55,23 +65,27 @@ window.PD_PHOTOS = {
       { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" }
     ],
     "debris": [
-      { src: "", alt: "Debris removal photo 1", caption: "" },
-      { src: "", alt: "Debris removal photo 2", caption: "" },
-      { src: "", alt: "Debris removal photo 3", caption: "" }
+      { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" },
+      { src: "house-fascia.jpg", alt: "Overgrown vegetation and leaning debris along a house", caption: "" }
     ],
     "winterization": [
-      { src: "", alt: "Winterization photo 1", caption: "" },
-      { src: "", alt: "Winterization photo 2", caption: "" },
-      { src: "", alt: "Winterization photo 3", caption: "" }
+      { src: "sink-winterized.jpg", alt: "Sink with a winterization notice posted", caption: "" },
+      { src: "antifreeze.jpg", alt: "Jug of RV and marine antifreeze used for winterizing plumbing", caption: "" },
+      { src: "drain-antifreeze.jpg", alt: "Antifreeze poured into a sink drain trap", caption: "" },
+      { src: "compressor.jpg", alt: "Air compressor used to blow out water lines", caption: "" },
+      { src: "water-heater.jpg", alt: "Water heater at a property being winterized", caption: "" }
     ],
     "inspections": [
-      { src: "", alt: "Property inspection photo 1", caption: "" },
-      { src: "", alt: "Property inspection photo 2", caption: "" },
-      { src: "", alt: "Property inspection photo 3", caption: "" }
+      { src: "roof.jpg", alt: "Roof condition photographed during an inspection", caption: "" },
+      { src: "window-notices.jpg", alt: "Window with notices posted at a vacant property", caption: "" },
+      { src: "water-heater.jpg", alt: "Water heater and wall condition documented at a property", caption: "" },
+      { src: "house-porch.jpg", alt: "Front of a house photographed for a condition report", caption: "" }
     ],
     "general": [
       { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
-      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" }
+      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" },
+      { src: "slider-lock.jpg", alt: "Installing a security lock on a sliding door track", caption: "" },
+      { src: "interior-floor.jpg", alt: "Empty room with hardwood floors and louvered closet doors", caption: "" }
     ],
 
     /* ---- Processing and office operations (use redacted screenshots and desk photos) ---- */
