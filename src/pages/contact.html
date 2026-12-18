@@ -1,0 +1,42 @@
+title: Contact PreservDesk: Request a Property Preservation Processing Quote
+description: Request a quote or consultation for property preservation bid processing, completion processing, account management or outsourcing. Email or use the form.
+path: /contact/
+crumb: Contact
+page: contact
+priority: 0.8
+---
+<section class="page-hero"><div class="wrap">
+<p class="crumbs"><a href="{{root}}">Home</a> / Contact</p>
+<h1>Request a quote or consultation</h1>
+<p class="lede">Tell us about your account and which tasks you want help with. We will reply by email with questions or a proposed scope.</p>
+</div></section>
+
+<section class="sec"><div class="wrap contact-grid">
+<div>
+<!-- To send the form to an inbox service, put its address in data-endpoint (see README). Without it, the form opens an email draft. -->
+<form class="form" id="inquiry-form" data-email="{{email}}" data-endpoint="">
+<div class="two">
+<div><label for="f-name">Name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" autocomplete="name" required maxlength="100"></div>
+<div><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" maxlength="150"></div>
+</div>
+<div><label for="f-email">Email <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+<div class="two">
+<div><label for="f-type">Your company <span class="req" aria-hidden="true">*</span></label><select id="f-type" name="type" required><option value="">Select one</option><option>Property preservation company</option><option>Contractor or vendor</option><option>REO or field services company</option><option>Other</option></select></div>
+<div><label for="f-service">Service needed <span class="req" aria-hidden="true">*</span></label><select id="f-service" name="service" required><option value="">Select one</option><option>Bid processing</option><option>Completion processing</option><option>Full account management</option><option>Outsourcing / operations support</option><option>Not sure yet</option></select></div>
+</div>
+<div><label for="f-volume">Approximate work orders per month</label><select id="f-volume" name="volume"><option value="">Prefer not to say</option><option>Under 100</option><option>100 to 500</option><option>500 to 1,500</option><option>More than 1,500</option></select></div>
+<div><label for="f-message">How can we help? <span class="req" aria-hidden="true">*</span></label><textarea id="f-message" name="message" required maxlength="3000"></textarea></div>
+<div class="hp" aria-hidden="true"><label for="f-web">Leave this field empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+<p class="small">Please do not include passwords, login details or property owner information. We use what you send only to reply to you. See our <a href="{{root}}privacy-policy/">Privacy Policy</a>.</p>
+<div><button class="btn" type="submit">Send request</button></div>
+<noscript><p class="small">This form needs JavaScript. Without it, please email <a href="mailto:{{email}}">{{email}}</a>.</p></noscript>
+<p class="status" id="form-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+<aside class="aside">
+<h2 class="h3">Prefer email?</h2>
+<p><a href="mailto:{{email}}">{{email}}</a></p>
+<h2 class="h3">What happens next</h2>
+<ol><li>We read your request and review your platforms and volume.</li><li>We reply by email with questions or a proposed scope.</li><li>We agree on scope and pricing before any work starts.</li></ol>
+</aside>
+</div></section>
