@@ -67,7 +67,7 @@ def render(meta, body, root):
 <meta property="og:title" content="{esc(meta["title"])}"><meta property="og:description" content="{esc(meta["description"])}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/brand/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="PreservDesk: property preservation processing and account management"><meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">'''
-    needs_photos = "data-gallery=" in body
+    needs_photos = "data-gallery=" in body or "data-marquee" in body
     scripts = (f'<script src="{root}js/photos.js" defer></script>' if needs_photos else "") + f'<script src="{root}js/site.js" defer></script>'
     foot_svc = "".join(f'<li><a href="{root}{h}">{t}</a></li>' for h, t in SERVICES)
     foot_legal = "".join(f'<li><a href="{root}{h}">{t}</a></li>' for h, t in LEGAL)

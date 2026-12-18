@@ -17,12 +17,12 @@ window.PD_PHOTOS = {
   galleries: {
     /* ---- Home page slideshow under the headline (slides automatically). Add 1 to 6 photos by filling in src; the strip stays hidden until at least one photo is set, and empty lines are skipped. Wide photos work best: about 2100 x 800 px. ---- */
     "hero": [
-      { src: "", alt: "Describe photo 1", caption: "" },
-      { src: "", alt: "Describe photo 2", caption: "" },
-      { src: "", alt: "Describe photo 3", caption: "" },
-      { src: "", alt: "Describe photo 4", caption: "" },
-      { src: "", alt: "Describe photo 5", caption: "" },
-      { src: "", alt: "Describe photo 6", caption: "" }
+      { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
+      { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
+      { src: "lockbox-door.jpg", alt: "Lockbox installed on the door knob of a secured property", caption: "" },
+      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" },
+      { src: "mowing-2.jpg", alt: "Riding mower cutting the lawn at a property", caption: "" },
+      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" }
     ],
 
     /* ---- Property preservation projects ---- */
@@ -43,14 +43,16 @@ window.PD_PHOTOS = {
       { src: "", alt: "Interior repair photo 3", caption: "" }
     ],
     "board-up": [
-      { src: "", alt: "Board-up and securing photo 1", caption: "" },
-      { src: "", alt: "Board-up and securing photo 2", caption: "" },
-      { src: "", alt: "Board-up and securing photo 3", caption: "" }
+      { src: "lockbox-door.jpg", alt: "Lockbox installed on the door knob of a secured property", caption: "" },
+      { src: "door-key.jpg", alt: "Door knob and key at a property being secured", caption: "" },
+      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" }
     ],
     "lawn": [
-      { src: "", alt: "Lawn maintenance and landscaping photo 1", caption: "" },
-      { src: "", alt: "Lawn maintenance and landscaping photo 2", caption: "" },
-      { src: "", alt: "Lawn maintenance and landscaping photo 3", caption: "" }
+      { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
+      { src: "trimming.jpg", alt: "Contractor trimming overgrown grass along a house foundation", caption: "" },
+      { src: "mowing-2.jpg", alt: "Riding mower cutting the lawn at a property", caption: "" },
+      { src: "grass-height.jpg", alt: "Tape measure documenting grass height", caption: "" },
+      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" }
     ],
     "debris": [
       { src: "", alt: "Debris removal photo 1", caption: "" },
@@ -68,9 +70,8 @@ window.PD_PHOTOS = {
       { src: "", alt: "Property inspection photo 3", caption: "" }
     ],
     "general": [
-      { src: "", alt: "General property preservation work photo 1", caption: "" },
-      { src: "", alt: "General property preservation work photo 2", caption: "" },
-      { src: "", alt: "General property preservation work photo 3", caption: "" }
+      { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
+      { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" }
     ],
 
     /* ---- Processing and office operations (use redacted screenshots and desk photos) ---- */
@@ -100,3 +101,32 @@ window.PD_PHOTOS = {
     ]
   }
 };
+
+/*
+  COMPANY LOGO STRIP (home page, slides slowly right to left)
+  - Each line is one company. With logo "" the company name is shown as text.
+  - To show a logo: save it (PNG, SVG or WebP, about 300 px wide, transparent or white background)
+    in assets/images/logos/ and set logo: "safeguard.png".
+  - Only add a company or logo you are allowed to show. Logos are trademarks of their owners;
+    get permission or confirm brand-usage rules first. Delete a line to remove a company.
+*/
+window.PD_CLIENTS = [
+  { name: "MCS", logo: "" },
+  { name: "Safeguard Properties", logo: "" },
+  { name: "MSI", logo: "" },
+  { name: "Five Brothers", logo: "" },
+  { name: "ServiceLink", logo: "" },
+  { name: "Xome", logo: "" },
+  { name: "NFR", logo: "" },
+  { name: "PPW", logo: "" },
+  { name: "Cyprexx", logo: "" },
+  { name: "Altisource", logo: "" },
+  { name: "Carrington Property Services", logo: "" },
+  { name: "RK Management Group", logo: "" },
+  { name: "Northsight Management", logo: "" },
+  { name: "SingleSource", logo: "" },
+  { name: "National Field Network", logo: "" },
+  { name: "Sand Castle Field Services", logo: "" },
+  { name: "Aim Your Way", logo: "" },
+  { name: "EZ Inspections", logo: "" }
+];
