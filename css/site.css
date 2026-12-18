@@ -267,3 +267,24 @@ details[open] summary::after{content:"\2212"}
 
 /* Smooth scrolling and GPU-composited sliders */
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.s-track,.m-track{will-change:transform;backface-visibility:hidden}}
+
+/* Pricing packages */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-lg);padding:26px 24px;background:#fff}
+.plan-main{border:2px solid var(--navy)}
+.plan-n{font:700 .78rem/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin:0 0 10px}
+.plan-p{margin:0 0 8px;font-family:var(--serif)}
+.plan-p b{font-size:2.1rem;font-weight:400;color:var(--navy)}
+.plan-p span{font:400 .95rem var(--sans);color:var(--muted)}
+.plan-d{color:var(--muted);margin:0 0 16px}
+.plan .ticks{flex:1}
+.plan .btn{align-self:flex-start;margin-top:12px}
+.plans-s .plan{padding:20px 22px}
+.plans-s .plan-d{margin:0}
+.plans+.actions,.plans-s+.actions{margin-top:28px}
+@media (max-width:860px){.plans{grid-template-columns:1fr}}
+.mbar a+a{background:transparent;color:inherit}
+.mbar a:last-child{background:var(--navy);color:#fff}
+@media (max-width:760px){.mbar a{padding:16px 4px}}
+.steps.trial{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:760px){.steps.trial{grid-template-columns:1fr}}

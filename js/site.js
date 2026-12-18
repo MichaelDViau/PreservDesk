@@ -104,6 +104,8 @@
   const form = d.getElementById("inquiry-form");
   if (form) {
     const status = d.getElementById("form-status");
+    const pick = new URLSearchParams(location.search).get("plan"), sel = d.getElementById("f-plan");
+    if (pick && sel && [...sel.options].some((o) => o.value === pick)) sel.value = pick;
     const say = (msg, kind) => { status.textContent = msg; status.removeAttribute("data-ok"); status.removeAttribute("data-err"); status.setAttribute(kind, ""); };
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
