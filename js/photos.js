@@ -15,12 +15,14 @@
 window.PD_PHOTOS = {
   hideEmptyGalleries: false,
   galleries: {
-    /* ---- Home page slideshow under the headline (slides automatically). Wide photos work best: about 2100 x 800 px. ---- */
+    /* ---- Home page slideshow under the headline (slides automatically). Add 1 to 6 photos by filling in src; the strip stays hidden until at least one photo is set, and empty lines are skipped. Wide photos work best: about 2100 x 800 px. ---- */
     "hero": [
-      { src: "", alt: "Property preservation project photo", caption: "" },
-      { src: "", alt: "Work order processing at the desk", caption: "" },
-      { src: "", alt: "Completed property preservation work", caption: "" },
-      { src: "", alt: "Our team at work", caption: "" }
+      { src: "", alt: "Describe photo 1", caption: "" },
+      { src: "", alt: "Describe photo 2", caption: "" },
+      { src: "", alt: "Describe photo 3", caption: "" },
+      { src: "", alt: "Describe photo 4", caption: "" },
+      { src: "", alt: "Describe photo 5", caption: "" },
+      { src: "", alt: "Describe photo 6", caption: "" }
     ],
 
     /* ---- Property preservation projects ---- */

@@ -19,9 +19,11 @@
   /* Photo slideshows: scroll-snap track + buttons. Data lives in js/photos.js */
   const lib = window.PD_PHOTOS;
   d.querySelectorAll("[data-gallery]").forEach((box) => {
-    const slides = lib && lib.galleries[box.dataset.gallery];
+    let slides = lib && lib.galleries[box.dataset.gallery];
+    /* data-real-only: show only entries that have a photo; hide the whole block (and its section) until there is one. */
+    if (slides && box.hasAttribute("data-real-only")) slides = slides.filter((s) => s.src);
     const stage = box.querySelector(".g-stage");
-    if (!slides || !slides.length || !stage) { box.hidden = true; return; }
+    if (!slides || !slides.length || !stage) { box.hidden = true; const sec = box.closest(".showcase"); if (sec) sec.hidden = true; return; }
     if (lib.hideEmptyGalleries && !slides.some((s) => s.src)) { box.hidden = true; return; }
     const track = d.createElement("ul");
     track.className = "g-track";
