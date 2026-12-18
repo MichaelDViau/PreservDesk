@@ -290,3 +290,4 @@ details[open] summary::after{content:"\2212"}
 @media (max-width:760px){.steps.trial{grid-template-columns:1fr}}
 .pay{margin:22px 0 0;font-weight:600}
 .plans-s+.pay{margin-top:22px}
+.plan-p .from{display:block;font:600 .8rem var(--sans);letter-spacing:.04em;color:var(--muted);margin-bottom:2px}
