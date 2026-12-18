@@ -44,7 +44,8 @@ ul,ol{margin:0 0 1em;padding-left:1.2em}
 .btn-light:hover{background:var(--paper);color:var(--navy)}
 .actions{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:28px}
 /* hero */
-.hero{padding:64px 0 56px;background:var(--paper);border-bottom:1px solid var(--line)}
+.hero{position:relative;isolation:isolate;padding:64px 0 56px;background:var(--paper) url(../assets/images/hero-blur.jpg) center/cover no-repeat;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(245,244,240,.78)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:start}
 .kicker{font:700 .78rem/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin-bottom:14px}
 .lede{font-size:1.15rem;color:var(--ink);max-width:62ch}
