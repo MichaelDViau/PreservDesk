@@ -193,11 +193,11 @@ th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .m-track ul{display:flex;align-items:center;margin:0;padding:0;list-style:none}
 .m-track li{display:flex;align-items:center;padding:0 22px;font:600 .95rem/1 var(--sans);color:var(--muted);white-space:nowrap;min-height:44px;border-left:1px solid var(--line)}
 .m-track img{height:34px;width:auto;filter:grayscale(1);opacity:.85}
-.m-view:hover .m-track,.marquee.paused .m-track{animation-play-state:paused}
-.m-pause{order:2;flex:none;min-height:36px;background:#fff;border:1px solid var(--line);color:var(--muted);font:600 .8rem var(--sans);padding:0 10px;border-radius:2px;cursor:pointer}
-.m-pause:hover{border-color:var(--navy);color:var(--navy)}
+.m-view:hover .m-track{animation-play-state:paused}
+
+
 @keyframes m-slide{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.m-track{animation:none}.m-view{overflow-x:auto}.m-pause{display:none}}
+@media (prefers-reduced-motion:reduce){.m-track{animation:none}.m-view{overflow-x:auto}}
 .strip{--w:min(1120px,100vw - 40px);--g:12px;padding:28px 0 4px;position:relative}
 .strip .wrap{position:relative}
 .s-view{overflow:hidden;height:calc((var(--w) - 3 * var(--g)) / 4 * .75)}
@@ -205,8 +205,8 @@ th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .s-track ul{display:flex;gap:var(--g);margin:0;padding:0 var(--g) 0 0;list-style:none}
 .s-track li{flex:none;width:calc((var(--w) - 3 * var(--g)) / 4)}
 .s-track img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
-.strip.paused .s-track,.s-view:hover .s-track{animation-play-state:paused}
-.s-pause{margin-top:8px}
+.s-view:hover .s-track{animation-play-state:paused}
+
 @keyframes s-slide{to{transform:translateX(-50%)}}
 @media (max-width:760px){.strip{--w:100vw - 32px;--g:10px}.strip{--w:calc(100vw - 32px)}.s-view{height:calc((var(--w) - var(--g)) / 2 * .75)}.s-track li{width:calc((var(--w) - var(--g)) / 2)}}
-@media (prefers-reduced-motion:reduce){.s-track{animation:none}.s-view{overflow-x:auto}.s-pause{display:none}}
+@media (prefers-reduced-motion:reduce){.s-track{animation:none}.s-view{overflow-x:auto}}
