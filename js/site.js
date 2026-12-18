@@ -114,15 +114,21 @@
       const endpoint = form.dataset.endpoint;
       if (endpoint) {
         const submit = form.querySelector("button[type=submit]");
-        submit.disabled = true;
+        const label = submit.textContent;
+        submit.disabled = true; submit.textContent = "Sending...";
+        say("Sending your request...", "data-ok");
         try {
           const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(Object.assign({}, data, { _subject: "Website inquiry: " + data.service, _template: "table", _captcha: "false" })) });
-          if (!r.ok) throw new Error(r.status);
+          let j = {};
+          try { j = await r.json(); } catch (_) {}
+          if (!r.ok || j.success === false || j.success === "false") throw new Error(j.message || r.status);
           form.reset();
-          say("Thank you. Your request was sent and we will reply by email.", "data-ok");
+          say("Thank you! Your request was sent. We will reply shortly by email.", "data-ok");
         } catch (_) {
-          say("Sorry, the form could not be sent. Please email " + email + " directly.", "data-err");
+          say("Sorry, the form could not be sent. Please try again or email " + email + " directly.", "data-err");
         }
+        status.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        submit.textContent = label;
         submit.disabled = false;
         return;
       }
