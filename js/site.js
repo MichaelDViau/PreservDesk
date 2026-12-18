@@ -93,6 +93,13 @@
     }
   });
 
+  /* Within each photo grid, show galleries that already have real photos first. */
+  if (lib) d.querySelectorAll(".gal-grid").forEach((grid) => {
+    const real = (g) => (lib.galleries[g.dataset.gallery] || []).some((p) => p.src);
+    const items = [...grid.children];
+    items.filter(real).concat(items.filter((g) => !real(g))).forEach((g) => grid.append(g));
+  });
+
   /* Inquiry form. If data-endpoint is set in the HTML it posts there; otherwise it opens an email draft. */
   const form = d.getElementById("inquiry-form");
   if (form) {
