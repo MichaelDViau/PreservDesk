@@ -5,7 +5,7 @@
      under 300 KB; use a short lowercase name such as exterior-1.jpg).
   2. In the list for that section, put the file name in src: "exterior-1.jpg"
   3. Write a plain-English description in alt (what the photo shows, for screen readers
-     and Google). Optionally add a caption and a tag such as "Before" or "After".
+     and Google). Optionally add a caption.
   4. Add or remove { ... } lines to show more or fewer photos in a slideshow.
 
   An entry with src "" shows a labelled placeholder. Do not put client names, addresses
@@ -18,33 +18,34 @@ window.PD_PHOTOS = {
     /* ---- Home page photo strip under the headline: shows 4 photos at once (2 on phones) and slides slowly. Add up to 8; empty src lines are skipped, and the strip hides if none are set. Any landscape photo works (shown 4:3). ---- */
     "hero": [
       { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
-      { src: "water-heater.jpg", alt: "Water heater and open wall at a vacant property", caption: "" },
+      { src: "water-heater-winterized.jpg", alt: "Water heater and furnace tagged as winterized", caption: "" },
       { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
-      { src: "sink-winterized.jpg", alt: "Sink in a winterized property with a winterization notice posted", caption: "" },
+      { src: "sink-antifreeze.jpg", alt: "Antifreeze poured into a sink during winterization", caption: "" },
       { src: "lockbox-door.jpg", alt: "Lockbox installed on the door knob of a secured property", caption: "" },
+      { src: "house-corner.jpg", alt: "Two-story vinyl-sided house exterior on a sunny day", caption: "" },
+      { src: "pressure-test.jpg", alt: "Pressure gauge reading during a plumbing air test", caption: "" },
+      { src: "edging.jpg", alt: "Contractor edging a driveway with a string trimmer", caption: "" },
+      { src: "shower-tag.jpg", alt: "Shower valve with a winterization tag attached", caption: "" },
+      { src: "empty-room.jpg", alt: "Empty dining and living area with a chandelier", caption: "" },
       { src: "house-trees.jpg", alt: "Single-story house with trees and a leaf-covered yard", caption: "" },
-      { src: "compressor.jpg", alt: "Air compressor used to blow out water lines during winterization", caption: "" },
-      { src: "house-porch.jpg", alt: "Front of a house with porch and mowed lawn", caption: "" },
-      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" },
-      { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" }
+      { src: "compressor-2.jpg", alt: "Air compressor used to blow out water lines", caption: "" }
     ],
 
     /* ---- Property preservation projects ---- */
-    "before-after": [
-      { src: "", alt: "Property exterior before preservation work", tag: "Before", caption: "" },
-      { src: "", alt: "Same property exterior after preservation work", tag: "After", caption: "" },
-      { src: "", alt: "Interior room before cleanout and repair", tag: "Before", caption: "" },
-      { src: "", alt: "Same interior room after cleanout and repair", tag: "After", caption: "" }
-    ],
     "exterior": [
+      { src: "house-corner.jpg", alt: "Two-story vinyl-sided house exterior on a sunny day", caption: "" },
+      { src: "porch-shrubs.jpg", alt: "Porch railing with overgrown shrubs that need trimming", caption: "" },
+      { src: "ac-unit.jpg", alt: "Outdoor air conditioning unit beside a house", caption: "" },
       { src: "house-fascia.jpg", alt: "Brick house exterior with damaged fascia and overgrown vegetation", caption: "" },
       { src: "house-trees.jpg", alt: "Single-story house with trees and a leaf-covered yard", caption: "" },
       { src: "roof.jpg", alt: "Asphalt shingle roof on a vacant property", caption: "" },
       { src: "house-porch.jpg", alt: "Front of a house with porch and mowed lawn", caption: "" }
     ],
     "interior": [
+      { src: "empty-room.jpg", alt: "Empty dining and living area with a chandelier", caption: "" },
       { src: "interior-floor.jpg", alt: "Empty room with hardwood floors and louvered closet doors", caption: "" },
-      { src: "sink-winterized.jpg", alt: "Bathroom sink with a winterization notice posted", caption: "" },
+      { src: "sink-tag.jpg", alt: "Bathroom sink with a winterization tag", caption: "" },
+      { src: "toilet-tag.jpg", alt: "Toilet with a winterization tag", caption: "" },
       { src: "water-heater.jpg", alt: "Water heater and open wall section in a utility room", caption: "" },
       { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" }
     ],
@@ -59,24 +60,36 @@ window.PD_PHOTOS = {
     ],
     "lawn": [
       { src: "mowing-1.jpg", alt: "Contractor mowing an overgrown lawn on a riding mower", caption: "" },
+      { src: "edging.jpg", alt: "Contractor edging a driveway with a string trimmer", caption: "" },
       { src: "trimming.jpg", alt: "Contractor trimming overgrown grass along a house foundation", caption: "" },
+      { src: "edger-close.jpg", alt: "String trimmer edging along a sidewalk", caption: "" },
       { src: "mowing-2.jpg", alt: "Riding mower cutting the lawn at a property", caption: "" },
       { src: "grass-height.jpg", alt: "Tape measure documenting grass height", caption: "" },
-      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" }
+      { src: "tall-grass.jpg", alt: "Measuring the height of overgrown grass with a tape measure", caption: "" },
+      { src: "porch-shrubs.jpg", alt: "Overgrown shrubs against a porch railing", caption: "" }
     ],
     "debris": [
       { src: "kitchen-cleanout.jpg", alt: "Kitchen with contents left behind that needs a cleanout", caption: "" },
       { src: "house-fascia.jpg", alt: "Overgrown vegetation and leaning debris along a house", caption: "" }
     ],
     "winterization": [
-      { src: "sink-winterized.jpg", alt: "Sink with a winterization notice posted", caption: "" },
-      { src: "antifreeze.jpg", alt: "Jug of RV and marine antifreeze used for winterizing plumbing", caption: "" },
+      { src: "water-heater-winterized.jpg", alt: "Water heater and furnace tagged as winterized", caption: "" },
+      { src: "shower-tag.jpg", alt: "Shower valve with a winterization tag attached", caption: "" },
+      { src: "sink-tag.jpg", alt: "Bathroom sink with a winterization tag", caption: "" },
+      { src: "toilet-tag.jpg", alt: "Toilet with a winterization tag", caption: "" },
+      { src: "sink-antifreeze.jpg", alt: "Antifreeze poured into a sink", caption: "" },
+      { src: "toilet-antifreeze.jpg", alt: "Antifreeze poured into a toilet bowl", caption: "" },
       { src: "drain-antifreeze.jpg", alt: "Antifreeze poured into a sink drain trap", caption: "" },
-      { src: "compressor.jpg", alt: "Air compressor used to blow out water lines", caption: "" },
-      { src: "water-heater.jpg", alt: "Water heater at a property being winterized", caption: "" }
+      { src: "pressure-test.jpg", alt: "Pressure gauge reading during a plumbing air test", caption: "" },
+      { src: "compressor-2.jpg", alt: "Air compressor used to blow out water lines", caption: "" },
+      { src: "compressor.jpg", alt: "Air compressor on site for winterization", caption: "" },
+      { src: "antifreeze.jpg", alt: "Jug of RV and marine antifreeze used for winterizing plumbing", caption: "" },
+      { src: "sink-winterized.jpg", alt: "Sink with a winterization notice posted", caption: "" }
     ],
     "inspections": [
+      { src: "empty-room.jpg", alt: "Interior room photographed during a condition inspection", caption: "" },
       { src: "roof.jpg", alt: "Roof condition photographed during an inspection", caption: "" },
+      { src: "ac-unit.jpg", alt: "Outdoor HVAC unit photographed for a condition report", caption: "" },
       { src: "window-notices.jpg", alt: "Window with notices posted at a vacant property", caption: "" },
       { src: "water-heater.jpg", alt: "Water heater and wall condition documented at a property", caption: "" },
       { src: "house-porch.jpg", alt: "Front of a house photographed for a condition report", caption: "" }
@@ -85,7 +98,8 @@ window.PD_PHOTOS = {
       { src: "house-yard.jpg", alt: "Vacant house with a mowed yard and a boarded-up window", caption: "" },
       { src: "house-exterior.jpg", alt: "House exterior with a boarded-up window", caption: "" },
       { src: "slider-lock.jpg", alt: "Installing a security lock on a sliding door track", caption: "" },
-      { src: "interior-floor.jpg", alt: "Empty room with hardwood floors and louvered closet doors", caption: "" }
+      { src: "interior-floor.jpg", alt: "Empty room with hardwood floors and louvered closet doors", caption: "" },
+      { src: "house-corner.jpg", alt: "Two-story vinyl-sided house exterior on a sunny day", caption: "" }
     ],
 
     /* ---- Processing and office operations (use redacted screenshots and desk photos) ---- */
