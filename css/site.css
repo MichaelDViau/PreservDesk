@@ -202,7 +202,7 @@ th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .m-track ul{display:flex;align-items:center;margin:0;padding:0;list-style:none}
 .m-track li{display:flex;align-items:center;padding:0 22px;font:600 .95rem/1 var(--sans);color:var(--muted);white-space:nowrap;min-height:44px;border-left:1px solid var(--line)}
 .m-track img{height:34px;width:auto;filter:grayscale(1);opacity:.85}
-.m-view:hover .m-track{animation-play-state:paused}
+
 
 
 @keyframes m-slide{to{transform:translateX(-50%)}}
@@ -214,7 +214,7 @@ th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .s-track ul{display:flex;gap:var(--g);margin:0;padding:0 var(--g) 0 0;list-style:none}
 .s-track li{flex:none;width:calc((var(--w) - 3 * var(--g)) / 4)}
 .s-track img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line)}
-.s-view:hover .s-track{animation-play-state:paused}
+
 
 @keyframes s-slide{to{transform:translateX(-50%)}}
 @media (max-width:760px){.strip{--w:100vw - 32px;--g:10px}.strip{--w:calc(100vw - 32px)}.s-view{height:calc((var(--w) - var(--g)) / 2 * .75)}.s-track li{width:calc((var(--w) - var(--g)) / 2)}}
@@ -244,3 +244,19 @@ details:first-of-type{border-top-color:var(--line)}
 .form input,.form select,.form textarea{border-radius:var(--r)}
 .note{border-radius:0 var(--r) var(--r) 0}
 .nav a.btn,.nav a.btn:hover,.nav a.btn[aria-current]{color:#fff;border-color:var(--navy)}
+.rows h3 a,.rows h2 a{text-decoration:none}
+.rows h3 a:hover,.rows h2 a:hover{text-decoration:underline}
+.mt2{margin-top:1.6em}
+.site-footer a{text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.rows a.more{text-decoration:none;color:var(--navy)}
+.rows a.more::after{content:" \2192"}
+.rows a.more:hover{text-decoration:underline}
+details summary{list-style:none;position:relative;padding-right:32px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:4px;top:12px;font:400 1.4rem/1 var(--sans);color:var(--olive)}
+details[open] summary::after{content:"\2212"}
+.sec{padding:56px 0}
+@media (max-width:760px){.sec{padding:40px 0}}
+.cols.two>ul.ticks{padding-right:28px}
+@media (max-width:760px){.cols.two>ul.ticks{padding-right:0}}
