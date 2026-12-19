@@ -21,3 +21,19 @@ Yellow highlighted text on the legal pages marks items that need you or an attor
 - **24-hour coverage.** Only promise it on Premium if the team can deliver it.
 - **Pruvan.** Named on the site as a platform we work in. Confirm that is accurate.
 - **Payments.** The site says you take ACH transfer, PayPal, Stripe, credit card and more. Make sure each is set up, and name the payment providers in the Privacy Policy if they will process visitor or client data. Add payment and refund terms to the Terms of Use.
+
+## Website risk review (20-point checklist, December 19, 2026)
+| # | Check | Status |
+| --- | --- | --- |
+| 1-2 | Privacy policy, Terms | Present, updated for trial, pricing, payments, WhatsApp. **Attorney review still needed.** |
+| 3-6 | Cookie policy, consent, disclaimers (items hidden in the screenshot) | Cookie policy present. Site sets no cookies. Non-affiliation notice on the home page and footer. |
+| 7 | Only necessary data | Form asks name, email, company type, service, message. Company and volume are optional. |
+| 8 | Analytics tracking | None installed. If you add analytics later, update the Cookie Policy and add a consent control first. |
+| 9 | Third-party embeds | None. Only outside services: FormSubmit (form delivery) and the WhatsApp link. No fonts, maps or videos from other sites. |
+| 10-14 | Accessibility, alt text, contrast, keyboard forms, button labels | Automated check (axe) found no violations on all 13 pages at desktop and phone width. All images have alt text. Forms are keyboard-operable with labels. |
+| 15 | Fake reviews | None on the site. Do not add reviews or testimonials that are not real and approved. |
+| 16 | Unsupported claims | **You must be able to prove each of these:** 8 years, 35+ full-time clients, North American team, 24-hour coverage (Premium), dedicated point of contact, photo check on every file, 14-day free trial, "we work with" Safeguard, MSI, Five Brothers, PPW and Pruvan. Remove or soften any you cannot back up. |
+| 17 | Business details | **Missing:** legal entity name, business address (if you want one shown), real phone number. The site shows the placeholder +1-xxx-xxx-xxxx. Replace it or hide it before launch. |
+| 18 | Image copyright | **Confirm:** the licence for the hero office photo (stock, source not recorded); permission to show the six third-party logos; that you own or may use the job photos (some may come from client work orders). |
+| 19 | Local laws | Assess state privacy laws (for example California) against your visitor numbers, and whether anyone is in Mexico. Texting or calling prospects has its own rules (see 20). |
+| 20 | Other legal risks | Email outreach must follow the CAN-SPAM Act (real sender, address, unsubscribe). Texting or WhatsApp marketing needs prior consent under U.S. rules (TCPA). Free-trial and payment terms should be in a signed agreement. Confidentiality (NDA) wording promised on the site should exist as a document. |
