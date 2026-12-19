@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll) settings: keep internal files off the public website.
+exclude:
+  - docs
+  - src
+  - tools
+  - README.md
+  - BRAND.md
+  - .htaccess
+  - _headers
